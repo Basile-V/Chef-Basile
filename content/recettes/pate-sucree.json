@@ -7,8 +7,6 @@
   "difficulty": 2,
   "minutes": { "prep": 20, "rest": 120 },
   "servings": { "count": 1, "unit": "fond de 28 cm" },
-  "photo": true,
-  "photoCredit": { "author": "lil'bear", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Lemon_cream_tartine_with_pink_petals.jpg" },
   "ingredients": [
     { "ingredient": "beurre", "qty": 125, "unit": "g", "note": "mou" },
     { "ingredient": "sucre glace", "qty": 90, "unit": "g" },

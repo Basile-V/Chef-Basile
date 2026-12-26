@@ -7,8 +7,6 @@
   "difficulty": 2,
   "minutes": { "prep": 25, "rest": 360 },
   "servings": { "count": 4, "unit": "personnes" },
-  "photo": true,
-  "photoCredit": { "author": "jules / stonesoup", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Chocolate_mousse_-_stonesoup.jpg" },
   "ingredients": [
     { "ingredient": "chocolat noir", "qty": 200, "unit": "g", "note": "1 tablette, à dessert" },
     { "ingredient": "œuf", "qty": 3 },

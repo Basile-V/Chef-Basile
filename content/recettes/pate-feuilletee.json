@@ -7,8 +7,6 @@
   "difficulty": 2,
   "minutes": { "prep": 25, "rest": 40 },
   "servings": { "count": 1, "unit": "pâton" },
-  "photo": true,
-  "photoCredit": { "author": "Roozitaa", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Making_puff_pastry_(butter_and_Water_dough_)_1.jpg" },
   "source": "École Lenôtre, « Feuilletage en 3 minutes »",
   "ingredients": [
     { "ingredient": "farine", "qty": 200, "unit": "g", "note": "type 45, tamisée" },

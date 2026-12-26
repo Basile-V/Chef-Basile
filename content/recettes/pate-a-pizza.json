@@ -7,8 +7,6 @@
   "difficulty": 1,
   "minutes": { "prep": 20, "rest": 120 },
   "servings": { "count": 3, "unit": "pizzas" },
-  "photo": true,
-  "photoCredit": { "author": "Sarahinloes", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Gemignani_Margherita_Pizza.JPG" },
   "ingredients": [
     { "ingredient": "farine", "qty": 500, "unit": "g" },
     { "ingredient": "eau", "qty": 32, "unit": "cl", "note": "tiède" },

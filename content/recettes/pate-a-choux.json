@@ -7,8 +7,6 @@
   "difficulty": 2,
   "minutes": { "prep": 25 },
   "servings": { "count": 30, "unit": "petits choux" },
-  "photo": true,
-  "photoCredit": { "author": "Two Helmets Cooking", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Choux_pastry_buns,_2009.jpg" },
   "ingredients": [
     { "ingredient": "eau", "qty": 25, "unit": "cl" },
     { "ingredient": "beurre", "qty": 100, "unit": "g", "note": "en morceaux" },

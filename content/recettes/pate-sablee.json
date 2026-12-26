@@ -7,8 +7,6 @@
   "difficulty": 1,
   "minutes": { "prep": 20, "rest": 30 },
   "servings": { "count": 2, "unit": "fonds de 28,5 cm" },
-  "photo": true,
-  "photoCredit": { "author": "rmkoske", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Strawberry,_kiwi_and_blueberry_tart_by_rmkoske.jpg" },
   "source": "Traité de Miamologie",
   "ingredients": [
     { "ingredient": "farine", "qty": 480, "unit": "g", "note": "T55 ou T45" },

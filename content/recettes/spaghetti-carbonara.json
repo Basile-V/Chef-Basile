@@ -7,8 +7,6 @@
   "difficulty": 2,
   "minutes": { "prep": 20, "cook": 30 },
   "servings": { "count": 4, "unit": "personnes" },
-  "photo": true,
-  "photoCredit": { "author": "Trishhhh", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_carbonara_-_Trishhhh.jpg" },
   "source": "Nabil Hadj Hassen, Salumeria Roscioli (Rome)",
   "ingredients": [
     { "ingredient": "spaghetti", "qty": 400, "unit": "g", "note": "de préférence des spaghettoni" },

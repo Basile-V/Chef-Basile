@@ -6,8 +6,6 @@
   "difficulty": 2,
   "minutes": { "prep": 20, "cook": 25 },
   "servings": { "count": 4, "unit": "personnes" },
-  "photo": true,
-  "photoCredit": { "author": "Hortensja Bukietowa", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:ABrusselswafflemarkt.jpg" },
   "ingredients": [
     { "ingredient": "farine", "qty": 500, "unit": "g" },
     { "ingredient": "lait", "qty": 0.75, "unit": "l" },
