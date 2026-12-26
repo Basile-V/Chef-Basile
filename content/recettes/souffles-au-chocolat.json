@@ -7,6 +7,8 @@
   "difficulty": 3,
   "minutes": { "prep": 15, "cook": 12 },
   "servings": { "count": 8, "unit": "personnes" },
+  "photo": true,
+  "photoCredit": { "author": "stu_spivack", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Chocolate_souffle.jpg" },
   "ingredients": [
     { "ingredient": "chocolat noir", "qty": 400, "unit": "g", "note": "à 70 %" },
     { "ingredient": "œuf", "qty": 6, "note": "environ 230 g de blancs" },

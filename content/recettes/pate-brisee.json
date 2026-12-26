@@ -7,6 +7,8 @@
   "difficulty": 1,
   "minutes": { "prep": 15, "rest": 60 },
   "servings": { "count": 1, "unit": "fond de 28 cm" },
+  "photo": true,
+  "photoCredit": { "author": "Romain Behar", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Recette_pate_brisee_etape_6.jpg" },
   "ingredients": [
     { "ingredient": "farine", "qty": 250, "unit": "g" },
     { "ingredient": "beurre", "qty": 125, "unit": "g", "note": "froid, en dés" },

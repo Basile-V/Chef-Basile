@@ -8,6 +8,8 @@
   "difficulty": 2,
   "minutes": { "prep": 15, "cook": 13 },
   "servings": { "count": 4, "unit": "personnes" },
+  "photo": true,
+  "photoCredit": { "author": "Kippelboy", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Coulant_with_chocolate.JPG" },
   "ingredients": [
     { "ingredient": "chocolat noir", "qty": 125, "unit": "g" },
     { "ingredient": "beurre", "qty": 100, "unit": "g" },

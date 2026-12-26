@@ -7,6 +7,8 @@
   "difficulty": 3,
   "minutes": { "prep": 45, "rest": 150 },
   "servings": { "count": 2, "unit": "fonds de 28 cm" },
+  "photo": true,
+  "photoCredit": { "author": "Roozitaa", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Making_puff_pastry_(butter_and_Water_dough_)_1.jpg" },
   "ingredients": [
     { "title": "Pour la détrempe" },
     { "ingredient": "farine", "qty": 250, "unit": "g" },

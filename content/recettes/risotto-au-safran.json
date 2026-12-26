@@ -7,6 +7,8 @@
   "difficulty": 2,
   "minutes": { "prep": 10, "cook": 30 },
   "servings": { "count": 4, "unit": "personnes" },
+  "photo": true,
+  "photoCredit": { "author": "Number55", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG" },
   "ingredients": [
     { "ingredient": "riz à risotto", "qty": 320, "unit": "g" },
     { "ingredient": "bouillon de viande", "qty": 1.33, "unit": "l", "note": "chaud" },
