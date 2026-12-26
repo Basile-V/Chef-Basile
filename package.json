@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite",
     "check": "oxlint --deny-warnings && tsc -b && node --test \"src/**/*.test.ts\"",
-    "build": "npm run check && vite build",
-    "preview": "vite preview"
+    "build": "npm run check && vite build && node scripts/pages.ts",
+    "preview": "vite preview",
+    "photo": "node scripts/photo.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

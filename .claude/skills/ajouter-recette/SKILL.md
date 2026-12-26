@@ -27,7 +27,8 @@ Le risque principal est une quantité mal lue sur une écriture manuscrite. Rien
 
 1. Ajouter d'abord les ingrédients manquants au dictionnaire.
 2. Créer `content/recettes/<slug>.json`. Reformuler les étapes, sans quantité.
-3. Lancer `npm run check` et corriger jusqu'au vert.
+3. Si une photo du plat est fournie (pas celle de la fiche) : `npm run photo -- <slug> <image>`, puis `"photo": true` dans le JSON.
+4. Lancer `npm run check` et corriger jusqu'au vert.
 
 ## 4. Faire valider
 
@@ -44,7 +45,7 @@ Pour un lot, une seule synthèse, les doutes en premier. Puis s'arrêter et atte
 
 1. Appliquer les corrections et relancer `npm run check`.
 2. Vérifier que la branche est `main`. Sinon, s'arrêter et le dire.
-3. Committer uniquement les fichiers de la recette : son JSON et `ingredients.json` s'il a changé. Message : `feat(recettes): ajoute <titre>`. Utiliser le skill `conventional-commit` s'il est disponible.
+3. Committer uniquement les fichiers de la recette : son JSON, ses deux photos, et `ingredients.json` s'il a changé. Message : `feat(recettes): ajoute <titre>`. Utiliser le skill `conventional-commit` s'il est disponible.
 4. `git push origin main`. Si le push est refusé, le dire : ne jamais forcer.
 5. Annoncer que la mise en ligne suit automatiquement.
 

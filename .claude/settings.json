@@ -4,6 +4,7 @@
     "allow": [
       "Bash(npm run check)",
       "Bash(npm run build)",
+      "Bash(npm run photo *)",
       "Bash(git push origin main)"
     ]
   },

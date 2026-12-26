@@ -103,7 +103,11 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
             className="photo"
             src={`/photos/${slug}.jpg`}
             alt={recipe.title}
-            style={{ backgroundImage: `url(/photos/${slug}-mini.jpg)` }}
+            // Hors ligne, une grande photo jamais ouverte laisse place à sa vignette.
+            onError={({ currentTarget: image }) => {
+              const mini = `/photos/${slug}-mini.jpg`
+              if (!image.src.endsWith(mini)) image.src = mini
+            }}
           />
         ) : (
           !cooking && <Thumb slug={slug} recipe={recipe} />

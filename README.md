@@ -5,6 +5,7 @@ Mes recettes, pour moi et mes proches. On cherche par nom, catégorie ou ingréd
 - Portions ajustables, mode cuisine qui garde l'écran allumé.
 - Filtres par type, origine, thème, régime, temps, difficulté et saison.
 - Favoris et liste de courses, enregistrés sur l'appareil.
+- Installable sur l'écran d'accueil, et utilisable hors ligne après une première visite.
 
 ## Lancer le site
 
@@ -51,3 +52,23 @@ npm run dev
 - Le régime végétarien ou vegan est déduit des ingrédients.
 
 `npm run check` nomme le fichier et le champ en cas d'erreur.
+
+### Photo du plat
+
+```sh
+npm run photo -- tarte-aux-pommes ~/Desktop/tarte.heic
+```
+
+La commande réduit l'image et retire ses métadonnées, dont la position GPS. Ajouter ensuite `"photo": true` à la recette. Sans photo, la recette affiche une tuile de couleur.
+
+## Mettre en ligne
+
+Le site est hébergé par Cloudflare Workers, en fichiers statiques seuls. Une fois le dépôt relié, chaque push sur `main` le met à jour.
+
+Réglage initial, dans le tableau de bord Cloudflare :
+
+1. Workers & Pages, puis importer le dépôt `Chef-Basile`. Le nom du Worker doit être `chef-basile`, comme dans [wrangler.jsonc](wrangler.jsonc).
+2. Commande de build : `npm run build`. Commande de déploiement : `npx wrangler deploy`.
+3. Reporter l'adresse obtenue dans [.env](.env), puis pousser : sans elle, les aperçus de partage n'ont pas d'image.
+
+Si un contrôle échoue, rien n'est publié et le site garde sa version précédente.

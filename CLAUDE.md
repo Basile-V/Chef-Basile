@@ -7,8 +7,9 @@ Site statique de recettes, en français, pour Basile et ses proches. On trouve u
 ```sh
 npm run dev      # développement, http://localhost:5173
 npm run check    # oxlint, types, puis tests (contenu compris)
-npm run build    # check, puis build dans dist/
+npm run build    # check, build dans dist/, puis une page HTML par recette
 npm run preview  # sert dist/, http://localhost:4173
+npm run photo -- <recette> <image>  # prépare la photo d'un plat
 ```
 
 ## Carte
@@ -19,6 +20,9 @@ npm run preview  # sert dist/, http://localhost:4173
 - `src/fixture.ts` : petit livre stable pour les tests de logique. Ne pas tester la logique sur le vrai contenu.
 - `src/pages/` : une page par adresse, choisie dans `App.tsx`.
 - `src/storage.ts` : seul accès à `localStorage`.
+- `scripts/pages.ts` : après le build, écrit `dist/recettes/<slug>.html` avec titre et photo, pour l'aperçu dans les messageries. React affiche la page.
+- `scripts/photo.ts` : redimensionne une photo et retire ses métadonnées (position GPS). Toute photo passe par lui.
+- `vite.config.ts` : mode hors ligne. `.env` : adresse publique du site, seule valeur à changer si elle bouge.
 
 Les règles détaillées se chargent selon le dossier touché : `.claude/rules/recettes.md` pour le contenu, `.claude/rules/react.md` pour le code. Pour ajouter une recette, suivre le skill `ajouter-recette`.
 
