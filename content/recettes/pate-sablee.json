@@ -1,0 +1,27 @@
+{
+  "title": "Pâte sablée",
+  "description": "Friable et beurrée, pour les tartes aux fruits et les petits sablés.",
+  "type": "pate-de-base",
+  "origin": "francaise",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 15, "rest": 60 },
+  "servings": { "count": 1, "unit": "fond de 28 cm" },
+  "ingredients": [
+    { "ingredient": "farine", "qty": 250, "unit": "g" },
+    { "ingredient": "beurre", "qty": 125, "unit": "g", "note": "froid, en dés" },
+    { "ingredient": "sucre", "qty": 100, "unit": "g" },
+    { "ingredient": "œuf", "qty": 1 },
+    { "ingredient": "sel", "qty": 1, "unit": "pincée" }
+  ],
+  "steps": [
+    "Mélanger la farine, le sucre et le sel.",
+    "Ajouter le beurre et sabler du bout des doigts.",
+    "Incorporer l'œuf battu et rassembler en boule, sans pétrir.",
+    "Filmer et laisser reposer au frais.",
+    "Étaler entre deux feuilles de papier cuisson."
+  ],
+  "tips": [
+    "La pâte casse facilement : les morceaux se ressoudent au doigt dans le moule."
+  ]
+}

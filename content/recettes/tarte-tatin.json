@@ -1,0 +1,25 @@
+{
+  "title": "Tarte Tatin",
+  "description": "Pommes caramélisées sous une pâte croustillante.",
+  "type": "dessert",
+  "origin": "francaise",
+  "themes": ["fruits", "reconfortant"],
+  "seasons": ["automne", "hiver"],
+  "difficulty": 2,
+  "minutes": { "prep": 30, "cook": 45 },
+  "servings": { "count": 6, "unit": "parts" },
+  "ingredients": [
+    { "recipe": "pate-brisee", "qty": 1 },
+    { "ingredient": "pomme", "qty": 1.5, "unit": "kg", "note": "à cuire" },
+    { "ingredient": "sucre", "qty": 150, "unit": "g" },
+    { "ingredient": "beurre", "qty": 100, "unit": "g" }
+  ],
+  "steps": [
+    "Éplucher les pommes, les épépiner et les couper en quartiers.",
+    "Faire un caramel blond avec le sucre dans un moule qui va sur le feu, puis ajouter le beurre.",
+    "Ranger les pommes bien serrées, côté bombé vers le bas, et les laisser confire 15 min à feu doux.",
+    "Couvrir avec la pâte, rentrer les bords et piquer le dessus.",
+    "Cuire 30 min à 190 °C.",
+    "Laisser tiédir 10 min avant de retourner."
+  ]
+}

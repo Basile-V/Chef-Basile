@@ -1,0 +1,25 @@
+{
+  "title": "Pâte brisée",
+  "description": "La pâte à tarte de tous les jours, salée ou sucrée.",
+  "type": "pate-de-base",
+  "origin": "francaise",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 15, "rest": 60 },
+  "servings": { "count": 1, "unit": "fond de 28 cm" },
+  "ingredients": [
+    { "ingredient": "farine", "qty": 250, "unit": "g" },
+    { "ingredient": "beurre", "qty": 125, "unit": "g", "note": "froid, en dés" },
+    { "ingredient": "eau", "qty": 5, "unit": "cl", "note": "bien froide" },
+    { "ingredient": "sel", "qty": 1, "unit": "pincée" }
+  ],
+  "steps": [
+    "Mélanger la farine et le sel, puis sabler avec le beurre du bout des doigts.",
+    "Ajouter l'eau et former une boule sans trop travailler la pâte.",
+    "Aplatir la boule, la filmer et la laisser reposer au frais.",
+    "Étaler sur un plan fariné et foncer le moule."
+  ],
+  "tips": [
+    "Ajouter l'eau peu à peu : selon la farine, il en faut un peu plus ou un peu moins."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Pâte feuilletée",
+  "description": "Six tours simples pour un feuilletage léger, fait au beurre.",
+  "type": "pate-de-base",
+  "origin": "francaise",
+  "themes": [],
+  "difficulty": 3,
+  "minutes": { "prep": 45, "rest": 150 },
+  "servings": { "count": 2, "unit": "fonds de 28 cm" },
+  "ingredients": [
+    { "title": "Pour la détrempe" },
+    { "ingredient": "farine", "qty": 250, "unit": "g" },
+    { "ingredient": "eau", "qty": 12.5, "unit": "cl", "note": "froide" },
+    { "ingredient": "beurre", "qty": 30, "unit": "g", "note": "fondu" },
+    { "ingredient": "sel", "qty": 5, "unit": "g" },
+    { "title": "Pour le tourage" },
+    { "ingredient": "beurre", "qty": 160, "unit": "g", "note": "froid, de préférence sec" }
+  ],
+  "steps": [
+    "Mélanger la farine, le sel, l'eau et le beurre fondu. Former un carré, filmer et laisser au frais 30 min.",
+    "Aplatir le beurre de tourage en carré entre deux feuilles de papier cuisson.",
+    "Étaler la détrempe, poser le beurre au centre et refermer les bords par-dessus.",
+    "Étaler en long rectangle et plier en trois : premier tour simple. Tourner la pâte d'un quart de tour et recommencer.",
+    "Laisser reposer 30 min au frais, puis refaire deux tours. Répéter jusqu'à six tours au total.",
+    "Laisser reposer 1 h au frais avant d'étaler."
+  ],
+  "tips": [
+    "Si le beurre ramollit ou perce, remettre la pâte au frais avant de continuer."
+  ]
+}

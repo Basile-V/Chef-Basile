@@ -1,0 +1,27 @@
+{
+  "title": "Pâte à pizza",
+  "description": "Souple et facile à étaler, avec une levée à température ambiante.",
+  "type": "pate-de-base",
+  "origin": "italienne",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 20, "rest": 120 },
+  "servings": { "count": 3, "unit": "pizzas" },
+  "ingredients": [
+    { "ingredient": "farine", "qty": 500, "unit": "g" },
+    { "ingredient": "eau", "qty": 32, "unit": "cl", "note": "tiède" },
+    { "ingredient": "levure de boulanger sèche", "qty": 7, "unit": "g" },
+    { "ingredient": "huile d'olive", "qty": 2, "unit": "c. à s." },
+    { "ingredient": "sel", "qty": 10, "unit": "g" }
+  ],
+  "steps": [
+    "Délayer la levure dans un peu d'eau tiède et attendre 5 min.",
+    "Mélanger la farine et le sel, ajouter la levure, le reste de l'eau et l'huile.",
+    "Pétrir 10 min, jusqu'à une pâte lisse et souple.",
+    "Couvrir et laisser lever : la pâte doit doubler de volume.",
+    "Diviser en boules et étaler à la main."
+  ],
+  "tips": [
+    "Cuire au plus chaud du four, sur une plaque déjà brûlante."
+  ]
+}

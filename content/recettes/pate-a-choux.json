@@ -1,0 +1,28 @@
+{
+  "title": "Pâte à choux",
+  "description": "La base des choux, éclairs, chouquettes et gougères.",
+  "type": "pate-de-base",
+  "origin": "francaise",
+  "themes": [],
+  "difficulty": 2,
+  "minutes": { "prep": 25 },
+  "servings": { "count": 30, "unit": "petits choux" },
+  "ingredients": [
+    { "ingredient": "eau", "qty": 25, "unit": "cl" },
+    { "ingredient": "beurre", "qty": 100, "unit": "g", "note": "en morceaux" },
+    { "ingredient": "sel", "qty": 1, "unit": "pincée" },
+    { "ingredient": "farine", "qty": 150, "unit": "g", "note": "tamisée" },
+    { "ingredient": "œuf", "qty": 4 }
+  ],
+  "steps": [
+    "Porter l'eau, le beurre et le sel à ébullition.",
+    "Hors du feu, verser la farine d'un coup et mélanger vivement.",
+    "Remettre sur feu doux et dessécher la pâte en remuant, jusqu'à ce qu'elle se détache de la casserole.",
+    "Laisser tiédir, puis incorporer les œufs un à un.",
+    "Pocher sur une plaque."
+  ],
+  "tips": [
+    "La pâte est prête quand elle forme un ruban qui retombe doucement. Ne pas ajouter tout le dernier œuf si elle l'est déjà.",
+    "Pour des choux nature : 25 min à 180 °C, sans ouvrir le four."
+  ]
+}

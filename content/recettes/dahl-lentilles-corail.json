@@ -1,0 +1,34 @@
+{
+  "title": "Dahl de lentilles corail",
+  "description": "Un plat unique doux et épicé, prêt avec le fond du placard.",
+  "type": "plat",
+  "origin": "indienne",
+  "themes": ["epice", "legumes", "reconfortant"],
+  "seasons": ["automne", "hiver"],
+  "difficulty": 1,
+  "minutes": { "prep": 15, "cook": 30 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "ingredients": [
+    { "ingredient": "lentille corail", "qty": 300, "unit": "g" },
+    { "ingredient": "tomate concassée", "qty": 400, "unit": "g" },
+    { "ingredient": "lait de coco", "qty": 40, "unit": "cl" },
+    { "ingredient": "eau", "qty": 50, "unit": "cl" },
+    { "ingredient": "oignon", "qty": 1 },
+    { "ingredient": "ail", "qty": 3, "unit": "gousse" },
+    { "ingredient": "gingembre", "qty": 20, "unit": "g", "note": "frais" },
+    { "ingredient": "huile neutre", "qty": 2, "unit": "c. à s." },
+    { "ingredient": "curcuma", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "cumin moulu", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "garam masala", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "sel" },
+    { "ingredient": "riz basmati", "qty": 250, "unit": "g", "note": "pour servir", "optional": true },
+    { "ingredient": "coriandre", "qty": 1, "unit": "botte", "optional": true }
+  ],
+  "steps": [
+    "Faire fondre l'oignon émincé dans l'huile.",
+    "Ajouter l'ail, le gingembre râpé et les épices, et remuer 1 min.",
+    "Verser les lentilles rincées, les tomates et l'eau. Laisser mijoter 20 min en remuant.",
+    "Ajouter le lait de coco, saler et poursuivre 5 min.",
+    "Servir avec le riz et la coriandre."
+  ]
+}

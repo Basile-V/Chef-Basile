@@ -1,0 +1,25 @@
+{
+  "title": "Pâte sucrée",
+  "description": "Fine et croquante, elle tient bien sous une crème ou un citron meringué.",
+  "type": "pate-de-base",
+  "origin": "francaise",
+  "themes": [],
+  "difficulty": 2,
+  "minutes": { "prep": 20, "rest": 120 },
+  "servings": { "count": 1, "unit": "fond de 28 cm" },
+  "ingredients": [
+    { "ingredient": "beurre", "qty": 125, "unit": "g", "note": "mou" },
+    { "ingredient": "sucre glace", "qty": 90, "unit": "g" },
+    { "ingredient": "poudre d'amandes", "qty": 30, "unit": "g" },
+    { "ingredient": "œuf", "qty": 1 },
+    { "ingredient": "farine", "qty": 250, "unit": "g" },
+    { "ingredient": "sel", "qty": 1, "unit": "pincée" }
+  ],
+  "steps": [
+    "Crémer le beurre avec le sucre glace, la poudre d'amandes et le sel.",
+    "Incorporer l'œuf.",
+    "Ajouter la farine en une fois et mélanger juste assez pour l'absorber.",
+    "Aplatir, filmer et laisser reposer au frais.",
+    "Étaler finement et foncer le moule."
+  ]
+}
