@@ -18,6 +18,7 @@ test('le temps total compte la pâte', () => {
   assert.equal(formatMinutes(65), '1 h 05')
   assert.equal(formatMinutes(60), '1 h')
   assert.equal(formatMinutes(45), '45 min')
+  assert.equal(formatMinutes(20200), '14 jours')
 })
 
 test('quantités lisibles', () => {

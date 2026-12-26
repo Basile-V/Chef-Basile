@@ -1,6 +1,6 @@
 export const UNITS = [
   'g', 'kg', 'ml', 'cl', 'l', 'c. à s.', 'c. à c.',
-  'pincée', 'gousse', 'tranche', 'botte', 'brin', 'feuille', 'sachet', 'boîte',
+  'pincée', 'gousse', 'tranche', 'botte', 'brin', 'feuille', 'sachet', 'boîte', 'trait',
 ] as const
 export const SEASONS = ['printemps', 'ete', 'automne', 'hiver'] as const
 export const DIFFICULTIES = { 1: 'Facile', 2: 'Moyen', 3: 'Difficile' } as const

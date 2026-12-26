@@ -28,6 +28,8 @@ export function totalMinutes(book: Book, slug: string): number {
 }
 
 export function formatMinutes(minutes: number) {
+  // Au-delà de deux jours (fermentations), les heures ne parlent plus.
+  if (minutes >= 2880) return `${Math.round(minutes / 1440)} jours`
   const hours = Math.floor(minutes / 60)
   const rest = minutes % 60
   if (hours === 0) return `${rest} min`
