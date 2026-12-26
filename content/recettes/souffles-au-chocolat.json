@@ -1,0 +1,34 @@
+{
+  "title": "Soufflés au chocolat",
+  "description": "Sur une meringue italienne, donc prêts à cuire dès la veille.",
+  "type": "dessert",
+  "origin": "francaise",
+  "themes": ["chocolat", "fete"],
+  "difficulty": 3,
+  "minutes": { "prep": 15, "cook": 12 },
+  "servings": { "count": 8, "unit": "personnes" },
+  "ingredients": [
+    { "ingredient": "chocolat noir", "qty": 400, "unit": "g", "note": "à 70 %" },
+    { "ingredient": "œuf", "qty": 6, "note": "environ 230 g de blancs" },
+    { "ingredient": "sucre", "qty": 180, "unit": "g", "note": "pour la meringue" },
+    { "ingredient": "eau", "qty": 15, "unit": "cl" },
+    { "title": "Pour les moules" },
+    { "ingredient": "beurre", "qty": 40, "unit": "g" },
+    { "ingredient": "sucre", "qty": 50, "unit": "g" }
+  ],
+  "steps": [
+    "Faire fondre le chocolat au bain-marie, puis le laisser tiédir sans durcir.",
+    "Beurrer les moules au pinceau, du bas vers le haut, et les sucrer. Les poser sur une plaque au frais.",
+    "Séparer les blancs des jaunes.",
+    "Chauffer l'eau et le sucre de la meringue. À 115 °C, commencer à fouetter les blancs.",
+    "À 121 °C, verser le sirop sur les blancs montés et fouetter jusqu'à ce que la meringue tiédisse.",
+    "Ajouter les jaunes à la meringue.",
+    "Incorporer le chocolat tiède, surtout pas chaud.",
+    "Remplir les moules à ras bord et lisser. Passer le pouce à l'intérieur du bord pour aider les soufflés à monter.",
+    "Préchauffer le four ventilé à 180 °C et cuire 12 min."
+  ],
+  "tips": [
+    "Les moules remplis se gardent jusqu'à 24 h au frais avant cuisson.",
+    "Accompagner éventuellement de crème fouettée à la vanille."
+  ]
+}

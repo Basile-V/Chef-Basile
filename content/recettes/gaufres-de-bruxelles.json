@@ -1,0 +1,27 @@
+{
+  "title": "Gaufres de Bruxelles",
+  "description": "Légères et croustillantes grâce aux blancs montés en neige.",
+  "type": "gouter",
+  "themes": ["reconfortant"],
+  "difficulty": 2,
+  "minutes": { "prep": 20, "cook": 25 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "ingredients": [
+    { "ingredient": "farine", "qty": 500, "unit": "g" },
+    { "ingredient": "lait", "qty": 0.75, "unit": "l" },
+    { "ingredient": "œuf", "qty": 4, "note": "blancs et jaunes séparés" },
+    { "ingredient": "beurre", "qty": 180, "unit": "g", "note": "fondu" },
+    { "ingredient": "levure chimique", "qty": 1, "unit": "sachet" },
+    { "ingredient": "sucre vanillé", "qty": 1, "unit": "sachet" }
+  ],
+  "steps": [
+    "Faire fondre doucement le beurre.",
+    "Mélanger la farine, la levure et le sucre vanillé dans un saladier.",
+    "Verser doucement les deux tiers du lait et bien mélanger.",
+    "Incorporer les jaunes d'œufs, puis le reste du lait, et bien battre la pâte.",
+    "Ajouter le beurre fondu.",
+    "Battre les blancs en neige.",
+    "Les ajouter délicatement à la pâte, en trois fois.",
+    "Cuire dans un gaufrier bien chaud."
+  ]
+}

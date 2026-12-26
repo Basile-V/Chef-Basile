@@ -1,0 +1,29 @@
+{
+  "title": "Mousse au chocolat",
+  "description": "Dense et aérienne, à préparer la veille pour le lendemain.",
+  "type": "dessert",
+  "origin": "francaise",
+  "themes": ["chocolat"],
+  "difficulty": 2,
+  "minutes": { "prep": 25, "rest": 360 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "ingredients": [
+    { "ingredient": "chocolat noir", "qty": 200, "unit": "g", "note": "1 tablette, à dessert" },
+    { "ingredient": "œuf", "qty": 3 },
+    { "ingredient": "crème liquide", "qty": 12, "unit": "cl", "note": "fleurette" },
+    { "ingredient": "sucre", "qty": 20, "unit": "g", "note": "semoule" }
+  ],
+  "steps": [
+    "Hacher le chocolat.",
+    "Porter la crème à ébullition, la verser sur le chocolat et mélanger comme une ganache.",
+    "Séparer les blancs des jaunes.",
+    "Fouetter les jaunes avec le sucre jusqu'à ce que le mélange blanchisse, puis les ajouter au chocolat.",
+    "Monter les blancs en neige.",
+    "Incorporer délicatement les blancs en trois fois, en soulevant de bas en haut.",
+    "Verser dans un plat creux, couvrir de film et laisser reposer 6 h au réfrigérateur."
+  ],
+  "tips": [
+    "Version au beurre, sans crème : pour 4 personnes, faire fondre le chocolat au bain-marie, puis ajouter hors du feu 40 g de beurre en morceaux.",
+    "Au micro-ondes, pour cette version : chocolat en morceaux avec 2 c. à s. d'eau, 2 min à puissance minimum."
+  ]
+}

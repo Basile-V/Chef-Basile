@@ -1,0 +1,35 @@
+{
+  "title": "Risotto au safran",
+  "description": "Crémeux et doré, lié au beurre et au parmesan hors du feu.",
+  "type": "plat",
+  "origin": "italienne",
+  "themes": ["riz", "reconfortant"],
+  "difficulty": 2,
+  "minutes": { "prep": 10, "cook": 30 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "ingredients": [
+    { "ingredient": "riz à risotto", "qty": 320, "unit": "g" },
+    { "ingredient": "bouillon de viande", "qty": 1.33, "unit": "l", "note": "chaud" },
+    { "ingredient": "oignon", "qty": 1 },
+    { "ingredient": "vin blanc", "qty": 10, "unit": "cl", "note": "sec" },
+    { "ingredient": "safran", "qty": 0.15, "unit": "g", "note": "en pistils ou en poudre" },
+    { "ingredient": "beurre", "qty": 80, "unit": "g" },
+    { "ingredient": "huile d'olive", "qty": 1, "unit": "c. à s." },
+    { "ingredient": "parmesan", "qty": 70, "unit": "g", "note": "râpé" },
+    { "ingredient": "sel" },
+    { "ingredient": "poivre" }
+  ],
+  "steps": [
+    "Garder le bouillon au chaud, sur feu très doux.",
+    "Éplucher l'oignon et le hacher très finement.",
+    "Dans une cocotte, chauffer l'huile et la moitié du beurre, puis y faire fondre l'oignon quelques minutes.",
+    "Ajouter le riz et remuer jusqu'à ce que les grains deviennent translucides.",
+    "Parsemer de safran, verser le vin blanc et le laisser s'évaporer à feu vif.",
+    "Baisser le feu au maximum, verser deux louches de bouillon et remuer sans arrêt jusqu'à absorption.",
+    "Continuer ainsi, louche après louche, une vingtaine de minutes. Goûter souvent pour vérifier la cuisson.",
+    "Arrêter quand le riz baigne dans une sauce très crémeuse.",
+    "Hors du feu, incorporer le reste du beurre et le parmesan en remuant.",
+    "Rectifier le sel, poivrer et servir aussitôt."
+  ],
+  "tips": ["La proportion de bouillon et de riz vient de la fiche. Les autres quantités sont une moyenne de recettes en ligne, à ajuster selon ton goût."]
+}

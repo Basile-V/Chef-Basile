@@ -1,0 +1,39 @@
+{
+  "title": "Spaghetti à la carbonara",
+  "description": "La version romaine : guanciale croustillant, pecorino et beaucoup de poivre, sans crème.",
+  "type": "plat",
+  "origin": "italienne",
+  "themes": ["pasta", "reconfortant"],
+  "difficulty": 2,
+  "minutes": { "prep": 20, "cook": 30 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "source": "Nabil Hadj Hassen, Salumeria Roscioli (Rome)",
+  "ingredients": [
+    { "ingredient": "spaghetti", "qty": 400, "unit": "g", "note": "de préférence des spaghettoni" },
+    { "ingredient": "guanciale", "qty": 250, "unit": "g" },
+    { "ingredient": "œuf", "qty": 1, "note": "entier" },
+    { "ingredient": "œuf", "qty": 3, "note": "jaunes seulement" },
+    { "ingredient": "pecorino romano", "qty": 210, "unit": "g" },
+    { "ingredient": "parmesan", "qty": 40, "unit": "g", "note": "24 mois d'affinage" },
+    { "ingredient": "poivre", "qty": 20, "unit": "g", "note": "noir, fraîchement moulu" }
+  ],
+  "steps": [
+    "Retirer le poivre et la couenne du guanciale, puis le couper en cubes de 1 cm.",
+    "Griller les cubes à feu vif dans une poêle. Quand un côté est croustillant, remuer jusqu'à ce que le gras soit fondu.",
+    "Baisser le feu et laisser confire le guanciale dans son gras une vingtaine de minutes.",
+    "Réserver les cubes croustillants au chaud, et garder le gras fondu.",
+    "Râper les deux fromages et les mélanger.",
+    "Plonger les pâtes dans une casserole d'eau bouillante salée.",
+    "Battre les œufs dans un saladier avec les trois quarts du fromage et les trois quarts du poivre.",
+    "Quand les pâtes sont presque cuites, garder quelques louches d'eau de cuisson et les égoutter.",
+    "Verser les pâtes dans le saladier, près du feu, et bien mélanger.",
+    "Laisser reposer 1 min, puis ajouter le guanciale et une cuillère de son gras.",
+    "Remuer vite, en cercles et de bas en haut, en ajoutant un peu d'eau de cuisson pour former une émulsion.",
+    "Servir aussitôt, avec le reste du fromage et du poivre."
+  ],
+  "tips": [
+    "Ne pas saler la sauce : le fromage et le guanciale suffisent.",
+    "Piler le poivre au mortier donne des éclats plus gros.",
+    "À défaut de guanciale, la pancetta est tolérée. Ni crème, ni lardons, ni ail, ni oignon."
+  ]
+}
