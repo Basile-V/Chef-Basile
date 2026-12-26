@@ -1,0 +1,50 @@
+{
+  "types": {
+    "aperitif": "Apéritif",
+    "entree": "Entrée",
+    "plat": "Plat",
+    "accompagnement": "Accompagnement",
+    "dessert": "Dessert",
+    "gouter": "Goûter",
+    "petit-dejeuner": "Petit-déjeuner",
+    "boulangerie": "Boulangerie",
+    "pate-de-base": "Pâte de base",
+    "sauce": "Sauce",
+    "boisson": "Boisson"
+  },
+  "origins": {
+    "francaise": "Française",
+    "italienne": "Italienne",
+    "asiatique": "Asiatique",
+    "indienne": "Indienne",
+    "orientale": "Orientale",
+    "mexicaine": "Mexicaine",
+    "americaine": "Américaine"
+  },
+  "themes": {
+    "fromage": "Fromage",
+    "chocolat": "Chocolat",
+    "fruits": "Fruits",
+    "legumes": "Légumes",
+    "viande": "Viande",
+    "volaille": "Volaille",
+    "poisson": "Poisson",
+    "pasta": "Pasta",
+    "riz": "Riz",
+    "soupe": "Soupe",
+    "salade": "Salade",
+    "epice": "Épicé",
+    "reconfortant": "Réconfortant",
+    "fete": "Fête"
+  },
+  "aisles": {
+    "fruits-legumes": "Fruits et légumes",
+    "boucherie": "Boucherie",
+    "poissonnerie": "Poissonnerie",
+    "cremerie": "Crèmerie",
+    "boulangerie": "Boulangerie",
+    "epicerie": "Épicerie",
+    "surgeles": "Surgelés",
+    "boissons": "Boissons"
+  }
+}
