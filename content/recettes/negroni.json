@@ -1,0 +1,20 @@
+{
+  "title": "Negroni",
+  "description": "Trois ingrédients à parts égales, pour l'amateur d'amertume.",
+  "type": "cocktail",
+  "origin": "italienne",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "gin", "qty": 2.5, "unit": "cl" },
+    { "ingredient": "campari", "qty": 2.5, "unit": "cl" },
+    { "ingredient": "vermouth rouge", "qty": 2.5, "unit": "cl" }
+  ],
+  "steps": [
+    "Déposer un gros glaçon dans un verre old fashioned.",
+    "Verser tous les ingrédients et mélanger."
+  ]
+}

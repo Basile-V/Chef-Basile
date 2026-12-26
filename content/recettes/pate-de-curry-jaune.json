@@ -1,0 +1,33 @@
+{
+  "title": "Pâte de curry jaune",
+  "description": "Kàeng kàri : la plus douce des trois, chaleureuse, au curcuma et au cumin.",
+  "type": "sauce",
+  "origin": "asiatique",
+  "themes": ["epice"],
+  "difficulty": 2,
+  "minutes": { "prep": 35, "cook": 5, "rest": 30 },
+  "servings": { "count": 1, "unit": "recette de pâte" },
+  "source": "François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "piment rouge séché", "qty": 10 },
+    { "ingredient": "graine de coriandre", "qty": 3, "unit": "c. à c." },
+    { "ingredient": "graine de cumin", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "grain de poivre blanc", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "sel", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "citronnelle", "qty": 3, "note": "tiges, partie blanche" },
+    { "ingredient": "galanga", "qty": 1, "unit": "c. à s." },
+    { "ingredient": "coriandre", "qty": 2, "unit": "c. à s.", "note": "racine, ou base des tiges" },
+    { "ingredient": "curcuma", "qty": 1, "unit": "c. à s.", "note": "frais, ou en poudre" },
+    { "ingredient": "échalote", "qty": 4 },
+    { "ingredient": "ail", "qty": 10, "unit": "gousse", "note": "ou 12" },
+    { "ingredient": "curry en poudre", "qty": 1, "unit": "c. à s.", "note": "thaï ou de Madras" },
+    { "ingredient": "pâte de crevettes", "qty": 1, "unit": "c. à s." }
+  ],
+  "steps": [
+    "Faire tremper les piments 30 min dans l'eau chaude, les égoutter et les hacher finement.",
+    "Torréfier à sec les graines de coriandre et de cumin dans une poêle, à feu doux.",
+    "Les piler au mortier avec le poivre. Ajouter le sel et les piments, et piler jusqu'à obtenir une pâte.",
+    "Ajouter les autres ingrédients en les pilant un à un, du plus ferme au plus tendre : citronnelle finement ciselée, galanga haché, racine de coriandre hachée, curcuma haché, échalotes hachées, ail haché, curry en poudre, puis pâte de crevettes chauffée quelques instants à la poêle pour adoucir son odeur.",
+    "Écraser jusqu'à obtenir une pâte lisse."
+  ]
+}

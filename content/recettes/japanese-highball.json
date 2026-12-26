@@ -1,0 +1,19 @@
+{
+  "title": "Japanese highball",
+  "description": "Deux ingrédients seulement, et beaucoup de précision.",
+  "type": "cocktail",
+  "origin": "asiatique",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "whiskey", "qty": 5, "unit": "cl", "note": "whisky japonais" },
+    { "ingredient": "eau gazeuse", "qty": 10, "unit": "cl", "note": "ou 12" }
+  ],
+  "steps": [
+    "Remplir de glace un verre highball glacé.",
+    "Verser le whisky, compléter d'eau gazeuse et mélanger doucement."
+  ]
+}

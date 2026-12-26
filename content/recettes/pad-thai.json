@@ -1,0 +1,53 @@
+{
+  "title": "Pad thai",
+  "description": "Des nouilles de riz sautées à feu vif, dans une sauce au tamarin aigre-douce.",
+  "type": "plat",
+  "origin": "asiatique",
+  "themes": ["poisson", "epice"],
+  "difficulty": 2,
+  "minutes": { "prep": 35, "cook": 15 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "source": "Caroline Trieu, La Cuisine thaïe illustrée (2024)",
+  "ingredients": [
+    { "ingredient": "nouille de riz", "qty": 250, "unit": "g", "note": "fraîches, plates, de 3 mm de large" },
+    { "ingredient": "gambas", "qty": 8, "note": "crues" },
+    { "ingredient": "œuf", "qty": 2 },
+    { "ingredient": "tofu ferme", "qty": 50, "unit": "g" },
+    { "ingredient": "crevette séchée", "qty": 3, "unit": "c. à s." },
+    { "ingredient": "radis salé fermenté", "qty": 2, "unit": "c. à s.", "note": "haché", "optional": true },
+    { "ingredient": "pousse de soja", "qty": 225, "unit": "g" },
+    { "ingredient": "ail", "qty": 3, "unit": "gousse" },
+    { "ingredient": "échalote", "qty": 1 },
+    { "ingredient": "ciboule", "qty": 4, "unit": "brin", "note": "gui chai, ou ciboulette à l'ail" },
+    { "ingredient": "huile neutre", "qty": 2, "unit": "c. à s.", "note": "pour les œufs" },
+    { "ingredient": "huile neutre", "qty": 3, "unit": "c. à s.", "note": "pour le tofu" },
+    { "ingredient": "huile neutre", "qty": 3, "unit": "c. à s.", "note": "pour les gambas" },
+    { "ingredient": "huile neutre", "qty": 2, "unit": "c. à s.", "note": "pour les crevettes séchées" },
+    { "title": "Pour la sauce" },
+    { "ingredient": "tamarin", "qty": 4, "unit": "c. à s.", "note": "pulpe" },
+    { "ingredient": "nuoc-mâm", "qty": 4, "unit": "c. à s.", "note": "ou autre sauce de poisson" },
+    { "ingredient": "sucre de palme", "qty": 2, "unit": "c. à s.", "note": "haché" },
+    { "ingredient": "sauce soja", "qty": 2, "unit": "c. à s.", "note": "foncée" },
+    { "title": "Pour servir" },
+    { "ingredient": "citron vert", "qty": 0.5, "note": "en quartiers" },
+    { "ingredient": "piment en flocons", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "cacahuète", "qty": 4, "unit": "c. à s.", "note": "grillées, non salées, concassées" }
+  ],
+  "steps": [
+    "Chauffer dans une casserole le tamarin, le nuoc-mâm, la sauce soja et le sucre de palme, jusqu'à ce qu'il fonde et que la sauce frémisse. Réserver.",
+    "Décortiquer les gambas sans enlever les têtes, et inciser le dos pour retirer l'intestin.",
+    "Hacher l'ail, émincer l'échalote et couper la ciboule en tronçons de 2 cm. Couper le tofu en morceaux de 1,5 × 0,5 cm.",
+    "Battre les œufs. Dans un wok, à feu vif, en faire une brouillade bien cuite dans leur huile. Débarrasser.",
+    "Toujours à feu vif, dorer le tofu dans son huile. Débarrasser.",
+    "Faire revenir les gambas 1 min de chaque côté dans leur huile. Les débarrasser en gardant l'huile dans le wok, et les arroser d'un peu de sauce.",
+    "Ajouter l'huile restante et frire les crevettes séchées à feu vif.",
+    "Baisser à feu moyen, ajouter l'ail, l'échalote et les radis hachés. Faire revenir 1 min.",
+    "Ajouter les nouilles et les sauter 1 min à feu vif. Dès qu'elles s'assouplissent, verser la sauce et sauter jusqu'à ce qu'elle soit absorbée.",
+    "Ajouter les pousses de soja, la ciboule, le tofu et les œufs. Faire revenir 1 min : les nouilles restent souples, les légumes croquants.",
+    "Remettre les gambas quelques secondes pour les réchauffer, puis retirer du feu.",
+    "Servir aussitôt, parsemé de cacahuètes, avec le citron vert, le piment et le reste des cacahuètes à part."
+  ],
+  "tips": [
+    "Avec des nouilles sèches : 150 g pour toute la recette, à faire tremper au moins 1 h dans l'eau froide."
+  ]
+}

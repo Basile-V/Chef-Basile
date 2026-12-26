@@ -1,0 +1,24 @@
+{
+  "title": "Mezcal sour",
+  "description": "Fumé, acidulé et coiffé d'une mousse de blanc d'œuf.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 2,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "mezcal", "qty": 5, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 2, "unit": "cl", "note": "jus" },
+    { "ingredient": "sirop d'agave", "qty": 1.5, "unit": "cl" },
+    { "ingredient": "œuf", "qty": 1, "note": "blanc seulement" }
+  ],
+  "steps": [
+    "Verser tous les ingrédients dans un shaker et secouer une première fois sans glace, pour faire mousser le blanc.",
+    "Ajouter des glaçons et secouer de nouveau.",
+    "Filtrer dans une coupe à cocktail, sans glace."
+  ],
+  "tips": [
+    "L'œuf est cru : le choisir très frais."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Old fashioned",
+  "description": "Le père des cocktails : du bourbon à peine sucré, relevé d'amers et d'orange.",
+  "type": "cocktail",
+  "origin": "americaine",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "whiskey", "qty": 5, "unit": "cl", "note": "bourbon, ou de seigle (rye)" },
+    { "ingredient": "morceau de sucre", "qty": 0.5 },
+    { "ingredient": "angostura", "qty": 2, "unit": "trait", "note": "bitter" },
+    { "ingredient": "orange", "note": "1 zeste par verre" }
+  ],
+  "steps": [
+    "Dans un verre old fashioned, imbiber le sucre d'angostura et l'écraser.",
+    "Ajouter un gros glaçon et le whiskey, puis mélanger.",
+    "Décorer du zeste d'orange."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Hugo spritz",
+  "description": "Le spritz du Tyrol du Sud, floral et mentholé.",
+  "type": "cocktail",
+  "origin": "italienne",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "prosecco", "qty": 10, "unit": "cl" },
+    { "ingredient": "liqueur de fleur de sureau", "qty": 3, "unit": "cl" },
+    { "ingredient": "eau gazeuse", "qty": 3, "unit": "cl" },
+    { "ingredient": "menthe", "note": "fraîche" }
+  ],
+  "steps": [
+    "Remplir de glace un grand verre à vin.",
+    "Verser le prosecco, la liqueur, puis l'eau gazeuse, et mélanger doucement.",
+    "Décorer de menthe."
+  ]
+}

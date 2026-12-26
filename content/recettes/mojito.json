@@ -1,0 +1,22 @@
+{
+  "title": "Mojito",
+  "description": "Né à Cuba : menthe fraîche, rhum blanc et beaucoup de glace pilée.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "rhum blanc", "qty": 5, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 0.5, "note": "en quartiers" },
+    { "ingredient": "sucre de canne", "qty": 2, "unit": "c. à c.", "note": "rases" },
+    { "ingredient": "menthe", "qty": 6, "unit": "feuille", "note": "fraîche, 6 à 8 par verre" },
+    { "ingredient": "eau gazeuse" }
+  ],
+  "steps": [
+    "Dans un verre highball, presser les quartiers de citron vert avec le sucre et la menthe, sans déchirer les feuilles.",
+    "Remplir de glace pilée et verser le rhum.",
+    "Compléter d'eau gazeuse et mélanger."
+  ]
+}

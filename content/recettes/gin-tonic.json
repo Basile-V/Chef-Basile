@@ -1,0 +1,20 @@
+{
+  "title": "Gin tonic",
+  "description": "Frais et sans détour, avec un zeste de citron pour réveiller le gin.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "gin", "qty": 5, "unit": "cl" },
+    { "ingredient": "tonic", "qty": 15, "unit": "cl", "note": "de bonne qualité" },
+    { "ingredient": "citron", "note": "1 zeste par verre" }
+  ],
+  "steps": [
+    "Remplir de glaçons un verre highball.",
+    "Verser le gin, puis le tonic, et mélanger doucement.",
+    "Ajouter le zeste de citron."
+  ]
+}

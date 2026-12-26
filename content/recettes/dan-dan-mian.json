@@ -1,0 +1,38 @@
+{
+  "title": "Dàn dàn miàn",
+  "description": "Les nouilles du Sichuan : une sauce piquante et acidulée, du porc sauté et un effet anesthésiant.",
+  "type": "plat",
+  "origin": "asiatique",
+  "themes": ["pasta", "viande", "epice"],
+  "difficulty": 1,
+  "minutes": { "prep": 15, "cook": 15 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "source": "Margot Zhang",
+  "ingredients": [
+    { "ingredient": "nouille de blé", "qty": 200, "unit": "g", "note": "fines" },
+    { "ingredient": "porc", "qty": 100, "unit": "g", "note": "haché" },
+    { "ingredient": "huile neutre", "qty": 1, "unit": "c. à s.", "note": "ou saindoux" },
+    { "ingredient": "sauce soja", "qty": 2, "unit": "c. à c.", "note": "claire" },
+    { "ingredient": "vin de Shaoxing", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "ciboule", "qty": 1 },
+    { "ingredient": "zha cai", "qty": 25, "unit": "g", "note": "tiges de moutarde fermentées" },
+    { "title": "Pour la sauce" },
+    { "ingredient": "sauce soja", "qty": 3, "unit": "c. à s.", "note": "claire" },
+    { "ingredient": "sauce soja", "qty": 2, "unit": "c. à c.", "note": "noire" },
+    { "ingredient": "huile de piment", "qty": 2, "unit": "c. à s." },
+    { "ingredient": "vinaigre de riz noir", "qty": 1, "unit": "c. à s." },
+    { "ingredient": "poivre du Sichuan", "qty": 1, "unit": "c. à c.", "note": "moulu" },
+    { "ingredient": "sucre", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "tahini", "qty": 1, "unit": "c. à s." },
+    { "ingredient": "beurre de cacahuète", "qty": 1, "unit": "c. à s." }
+  ],
+  "steps": [
+    "Mélanger tous les ingrédients de la sauce au petit fouet, jusqu'à ce qu'elle soit homogène. La répartir dans les bols.",
+    "Émincer la ciboule et le zha cai.",
+    "Chauffer l'huile dans un wok à feu vif et faire revenir le porc 2 à 3 min.",
+    "Ajouter la sauce soja et le vin de Shaoxing, puis cuire encore 1 à 2 min à feu moyen, en remuant. Réserver.",
+    "Cuire les nouilles dans l'eau bouillante, selon le paquet. Les égoutter en gardant un peu d'eau de cuisson.",
+    "Répartir les nouilles dans les bols, ajouter un peu d'eau de cuisson, puis le porc.",
+    "Parsemer de ciboule et de zha cai. Mélanger et déguster."
+  ]
+}

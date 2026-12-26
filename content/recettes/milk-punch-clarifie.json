@@ -1,0 +1,24 @@
+{
+  "title": "Milk punch clarifié",
+  "description": "Un punch du XVIIIe siècle, rendu limpide et soyeux par le lait.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 2,
+  "minutes": { "prep": 15, "rest": 30 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "rhum ambré", "qty": 5, "unit": "cl" },
+    { "ingredient": "cognac", "qty": 2, "unit": "cl" },
+    { "ingredient": "liqueur d'orange", "qty": 2, "unit": "cl" },
+    { "ingredient": "citron", "qty": 3, "unit": "cl", "note": "jus" },
+    { "ingredient": "lait", "qty": 4, "unit": "cl", "note": "entier" }
+  ],
+  "steps": [
+    "Mélanger les alcools et le jus de citron.",
+    "Verser ce mélange dans le lait, et non l'inverse.",
+    "Laisser cailler 30 min.",
+    "Filtrer au filtre à café, jusqu'à obtenir un liquide limpide.",
+    "Servir glacé, avec ou sans glace."
+  ]
+}

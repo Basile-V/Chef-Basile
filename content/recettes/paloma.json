@@ -1,0 +1,22 @@
+{
+  "title": "Paloma",
+  "description": "Le long drink mexicain à la tequila et au pamplemousse.",
+  "type": "cocktail",
+  "origin": "mexicaine",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "tequila", "qty": 5, "unit": "cl", "note": "blanco" },
+    { "ingredient": "soda au pamplemousse", "qty": 10, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 1, "unit": "cl", "note": "jus" },
+    { "ingredient": "sel", "note": "pour le bord du verre", "optional": true }
+  ],
+  "steps": [
+    "Givrer de sel le bord d'un verre highball, si souhaité.",
+    "Remplir de glace, puis verser la tequila et le jus de citron vert.",
+    "Compléter de soda et mélanger doucement."
+  ]
+}

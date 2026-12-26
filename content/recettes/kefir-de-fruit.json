@@ -1,0 +1,28 @@
+{
+  "title": "Kéfir de fruit",
+  "description": "Une limonade fermentée, pétillante et à peine sucrée, qui se fait presque toute seule.",
+  "type": "boisson",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 10, "rest": 5760 },
+  "servings": { "count": 1, "unit": "litre" },
+  "source": "Christophe Lavelle",
+  "ingredients": [
+    { "ingredient": "eau", "qty": 1, "unit": "l", "note": "pauvre en chlore : de source ou minérale" },
+    { "ingredient": "sucre", "qty": 20, "unit": "g", "note": "jusqu'au double, selon le goût" },
+    { "ingredient": "figue séchée", "qty": 1, "note": "ou un abricot sec, un pruneau, une petite poignée de raisins secs" },
+    { "ingredient": "citron", "qty": 2, "unit": "tranche", "note": "ou 3" },
+    { "ingredient": "grain de kéfir", "qty": 20, "unit": "g", "note": "de fruit, pas de lait" }
+  ],
+  "steps": [
+    "Mettre tous les ingrédients dans un bocal à joint hermétique.",
+    "Laisser fermenter 48 h à température ambiante. Des bulles montent après quelques heures, et le liquide se trouble au bout de 24 h.",
+    "Filtrer et transvaser dans une bouteille en verre à bouchon mécanique, type limonade.",
+    "Laisser encore 48 h à température ambiante, pour la prise de mousse.",
+    "Mettre au réfrigérateur pour stopper la fermentation, et servir bien frais."
+  ],
+  "tips": [
+    "Ouvrir doucement : la bouteille est sous pression et peut gicler.",
+    "Les grains se multiplient à chaque fermentation : le surplus se donne. Ceux du commerce sont souvent déshydratés et doivent être réactivés."
+  ]
+}

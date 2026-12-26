@@ -1,0 +1,45 @@
+{
+  "title": "Kimchi",
+  "description": "Du chou chinois fermenté, croquant, pimenté et plein d'umami.",
+  "type": "accompagnement",
+  "origin": "asiatique",
+  "themes": ["legumes", "epice"],
+  "seasons": ["automne", "hiver"],
+  "difficulty": 2,
+  "minutes": { "prep": 45, "cook": 5, "rest": 10215 },
+  "servings": { "count": 1, "unit": "bocal de 1 litre" },
+  "source": "Luna Kyung",
+  "ingredients": [
+    { "ingredient": "chou chinois", "qty": 700, "unit": "g", "note": "pé-tsaï" },
+    { "ingredient": "radis blanc", "qty": 150, "unit": "g", "note": "asiatique" },
+    { "ingredient": "sel", "qty": 100, "unit": "g", "note": "de mer, pour le chou" },
+    { "ingredient": "eau", "qty": 1, "unit": "l", "note": "pour le chou" },
+    { "ingredient": "sel", "qty": 20, "unit": "g", "note": "de mer, pour le radis" },
+    { "title": "Pour l'assaisonnement" },
+    { "ingredient": "gochugaru", "qty": 15, "unit": "g", "note": "flocons de piment coréen, jusqu'au double selon le goût" },
+    { "ingredient": "ciboule", "qty": 30, "unit": "g" },
+    { "ingredient": "ail", "qty": 15, "unit": "g", "note": "haché" },
+    { "ingredient": "gingembre", "qty": 5, "unit": "g", "note": "haché" },
+    { "ingredient": "nuoc-mâm", "qty": 1, "unit": "c. à s." },
+    { "ingredient": "sucre", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "farine de riz", "qty": 1, "unit": "c. à s.", "note": "rase" },
+    { "ingredient": "eau", "qty": 7.5, "unit": "cl" }
+  ],
+  "steps": [
+    "Couper le chou en morceaux de 3 à 4 cm, en gardant une feuille entière. Couper le radis à la même taille, sur 5 mm d'épaisseur, et les ciboules en tronçons de 3 cm.",
+    "Dans un grand saladier, dissoudre le sel du chou dans son eau. Ajouter le chou et la feuille entière.",
+    "Laisser macérer 2 à 4 h en remuant de temps en temps. Le salage est fait quand une côte épaisse se courbe sans casser.",
+    "Rincer le chou trois fois à l'eau claire, puis l'égoutter 10 min dans une passoire.",
+    "Mélanger le radis avec son sel, laisser macérer 15 min, puis l'égoutter.",
+    "Dans une petite casserole, mélanger la farine de riz et l'eau de l'assaisonnement, faire bouillir brièvement et laisser refroidir.",
+    "Mélanger tous les ingrédients de l'assaisonnement dans un saladier, puis ajouter le chou et le radis.",
+    "Remplir le bocal petit à petit, en tassant pour chasser l'air, sans dépasser 80 % de sa capacité.",
+    "Recouvrir avec la feuille entière, verser le jus restant et fermer.",
+    "Laisser fermenter 2 jours à température ambiante, puis mettre au réfrigérateur.",
+    "Attendre au moins une semaine avant de goûter."
+  ],
+  "tips": [
+    "Il est meilleur après 2 à 3 semaines.",
+    "Préférer des légumes bio, qui fermentent mieux."
+  ]
+}

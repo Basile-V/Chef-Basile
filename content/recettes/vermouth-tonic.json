@@ -1,0 +1,20 @@
+{
+  "title": "Vermouth & tonic",
+  "description": "Un apéritif long et léger en alcool, à l'orange.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "vermouth", "qty": 6, "unit": "cl" },
+    { "ingredient": "tonic", "qty": 8, "unit": "cl", "note": "de bonne qualité, ou 10" },
+    { "ingredient": "orange", "note": "1 zeste ou 1 quartier par verre" }
+  ],
+  "steps": [
+    "Remplir de glace un verre highball.",
+    "Verser le vermouth, puis le tonic, et mélanger doucement.",
+    "Ajouter l'orange."
+  ]
+}

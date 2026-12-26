@@ -1,0 +1,39 @@
+{
+  "title": "Udon",
+  "description": "De grosses nouilles japonaises, lisses et élastiques, pétries avec les pieds.",
+  "type": "plat",
+  "origin": "asiatique",
+  "themes": ["pasta"],
+  "difficulty": 2,
+  "minutes": { "prep": 45, "cook": 13, "rest": 120 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "ingredients": [
+    { "ingredient": "farine", "qty": 400, "unit": "g", "note": "de force moyenne ; à défaut, moitié T55 et moitié gruau" },
+    { "ingredient": "eau", "qty": 18, "unit": "cl" },
+    { "ingredient": "sel", "qty": 18, "unit": "g", "note": "fin" },
+    { "title": "Pour les servir en soupe" },
+    { "ingredient": "eau", "qty": 1, "unit": "l", "optional": true },
+    { "ingredient": "kombu", "qty": 5, "unit": "g", "optional": true },
+    { "ingredient": "katsuobushi", "qty": 5, "unit": "g", "note": "bonite séchée", "optional": true },
+    { "ingredient": "sauce soja", "qty": 1.5, "unit": "c. à s.", "optional": true },
+    { "ingredient": "mirin", "qty": 1, "unit": "c. à s.", "optional": true },
+    { "ingredient": "sucre", "qty": 1, "unit": "c. à c.", "optional": true },
+    { "ingredient": "sel", "qty": 0.33, "unit": "c. à c.", "optional": true }
+  ],
+  "steps": [
+    "Dissoudre le sel dans l'eau, puis verser peu à peu sur la farine en remuant, jusqu'à une pâte grossière et friable. La rassembler en boule.",
+    "Glisser la boule dans un grand sac plastique épais et propre, le fermer et la fouler aux pieds pour l'aplatir.",
+    "Replier la pâte en trois, reformer une boule et recommencer jusqu'à ce qu'elle soit lisse et élastique : 5 min suffisent.",
+    "Envelopper et laisser reposer au moins 2 h à température ambiante.",
+    "Sur un plan fariné, étaler la pâte sur 3 à 4 mm d'épaisseur. Fariner, plier en trois et couper au couteau des lanières de 3 à 4 mm de large.",
+    "Dérouler les nouilles et les fariner en les démêlant.",
+    "Les cuire 10 à 13 min à l'eau bouillante non salée, en remuant : elles doivent être tendres mais fermes.",
+    "Égoutter et rincer à l'eau froide, en frottant délicatement pour retirer l'amidon.",
+    "Servir froid avec un bouillon de trempage, ou chaud en soupe.",
+    "Pour la soupe : préparer un dashi avec l'eau, le kombu et le katsuobushi. En garder les quatre cinquièmes et ajouter la sauce soja, le mirin, le sucre et le sel.",
+    "Chauffer sans faire bouillir, plonger les nouilles, garnir selon l'envie et servir aussitôt."
+  ],
+  "tips": [
+    "Les nouilles seules sont vegan : c'est la bonite séchée du bouillon qui ne l'est pas."
+  ]
+}

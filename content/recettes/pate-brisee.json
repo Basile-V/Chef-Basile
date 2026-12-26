@@ -1,27 +1,34 @@
 {
   "title": "Pâte brisée",
-  "description": "La pâte à tarte de tous les jours, salée ou sucrée.",
+  "description": "La pâte à tarte de tous les jours, riche en beurre et assemblée sans pétrir.",
   "type": "pate-de-base",
   "origin": "francaise",
   "themes": [],
   "difficulty": 1,
-  "minutes": { "prep": 15, "rest": 60 },
-  "servings": { "count": 1, "unit": "fond de 28 cm" },
+  "minutes": { "prep": 20, "rest": 60 },
+  "servings": { "count": 1, "unit": "fond de 28,5 cm" },
   "photo": true,
   "photoCredit": { "author": "Romain Behar", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Recette_pate_brisee_etape_6.jpg" },
+  "source": "Traité de Miamologie",
   "ingredients": [
-    { "ingredient": "farine", "qty": 250, "unit": "g" },
-    { "ingredient": "beurre", "qty": 125, "unit": "g", "note": "froid, en dés" },
-    { "ingredient": "eau", "qty": 5, "unit": "cl", "note": "bien froide" },
-    { "ingredient": "sel", "qty": 1, "unit": "pincée" }
+    { "ingredient": "farine", "qty": 240, "unit": "g", "note": "T55 ou T45" },
+    { "ingredient": "beurre", "qty": 145, "unit": "g", "note": "en dés" },
+    { "ingredient": "œuf", "qty": 1, "note": "entier" },
+    { "ingredient": "eau", "qty": 2, "unit": "c. à s.", "note": "ou lait, plus ou moins selon la farine" },
+    { "ingredient": "sel", "qty": 4, "unit": "g" },
+    { "ingredient": "sucre", "qty": 5, "unit": "g" }
   ],
   "steps": [
-    "Mélanger la farine et le sel, puis sabler avec le beurre du bout des doigts.",
-    "Ajouter l'eau et former une boule sans trop travailler la pâte.",
-    "Aplatir la boule, la filmer et la laisser reposer au frais.",
-    "Étaler sur un plan fariné et foncer le moule."
+    "Former une fontaine avec la farine. Verser l'eau et l'œuf au centre, puis ajouter le sel, le sucre et le beurre.",
+    "Amalgamer du bout des doigts en écrasant les morceaux de beurre.",
+    "Fraiser une ou deux fois : aplatir la pâte sous la paume en appuyant bien, jusqu'à ce que tout soit mélangé. Ne pas pétrir.",
+    "Former une boule aplatie, la fariner un peu, la filmer et la laisser 1 h au réfrigérateur.",
+    "Étaler sur un plan peu fariné, entre 3 et 5 mm d'épaisseur.",
+    "Cuire à 180 °C, le temps indiqué par la recette de la tarte."
   ],
   "tips": [
-    "Ajouter l'eau peu à peu : selon la farine, il en faut un peu plus ou un peu moins."
+    "Pour un moule de 26,5 cm : 220 g de farine et 135 g de beurre.",
+    "Cuisson à blanc : 20 à 25 min à 130 °C, quel que soit le diamètre.",
+    "L'idéal est de travailler des ingrédients entre 10 et 15 °C : le beurre n'est alors ni trop dur ni trop mou."
   ]
 }

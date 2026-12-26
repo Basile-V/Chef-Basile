@@ -1,0 +1,19 @@
+{
+  "title": "Caïpirinha",
+  "description": "Le cocktail national du Brésil, franc et très citronné.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "cachaça", "qty": 5, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 0.5, "note": "en quartiers" },
+    { "ingredient": "sucre de canne", "qty": 2, "unit": "c. à c.", "note": "rases" }
+  ],
+  "steps": [
+    "Dans un verre old fashioned, piler les quartiers de citron vert avec le sucre.",
+    "Remplir de glace, verser la cachaça et mélanger."
+  ]
+}

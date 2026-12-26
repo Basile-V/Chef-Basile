@@ -1,0 +1,20 @@
+{
+  "title": "Tommy's margarita",
+  "description": "Une margarita sans triple sec, qui laisse parler la tequila.",
+  "type": "cocktail",
+  "origin": "americaine",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "tequila", "qty": 6, "unit": "cl", "note": "100 % agave" },
+    { "ingredient": "citron vert", "qty": 3, "unit": "cl", "note": "jus" },
+    { "ingredient": "sirop d'agave", "qty": 2, "unit": "cl" }
+  ],
+  "steps": [
+    "Verser tous les ingrédients dans un shaker rempli de glaçons et secouer.",
+    "Filtrer dans un verre old fashioned."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Dal du Kerala",
+  "description": "Des lentilles corail fondantes à la noix de coco, relevées de graines de moutarde éclatées.",
+  "type": "plat",
+  "origin": "indienne",
+  "themes": ["epice", "reconfortant"],
+  "difficulty": 1,
+  "minutes": { "prep": 15, "cook": 35 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "source": "Beena Paradin Migotto",
+  "ingredients": [
+    { "ingredient": "lentille corail", "qty": 120, "unit": "g" },
+    { "ingredient": "tomate", "qty": 2 },
+    { "ingredient": "échalote", "qty": 3, "note": "grosses" },
+    { "ingredient": "eau", "qty": 35, "unit": "cl", "note": "pour les lentilles" },
+    { "ingredient": "noix de coco râpée", "qty": 4, "unit": "c. à s." },
+    { "ingredient": "curcuma", "qty": 0.5, "unit": "c. à c." },
+    { "ingredient": "eau", "qty": 15, "unit": "cl", "note": "pour la noix de coco" },
+    { "ingredient": "feuille de cari", "qty": 10 },
+    { "ingredient": "cumin moulu", "qty": 0.5, "unit": "c. à c." },
+    { "ingredient": "piment en poudre", "qty": 2, "unit": "pincée", "note": "rouge" },
+    { "ingredient": "graine de moutarde", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "huile neutre", "qty": 2, "unit": "c. à s." },
+    { "ingredient": "sel" }
+  ],
+  "steps": [
+    "Laver les tomates et les couper en quatre. Peler les échalotes et les couper en rondelles. Laver les lentilles.",
+    "Réunir les lentilles, les échalotes, les tomates et leur eau dans une casserole. Couvrir et cuire 25 à 30 min à feu moyen.",
+    "Pendant ce temps, mélanger la noix de coco et le curcuma avec le reste de l'eau.",
+    "Quand les lentilles sont cuites, incorporer le mélange à la noix de coco, les feuilles de cari lavées, le cumin et le piment.",
+    "Saler, cuire encore 5 min et rectifier l'assaisonnement.",
+    "Chauffer l'huile dans une petite poêle à feu vif. Ajouter les graines de moutarde, couvrir et attendre qu'elles éclatent.",
+    "Les incorporer aux lentilles et servir."
+  ]
+}

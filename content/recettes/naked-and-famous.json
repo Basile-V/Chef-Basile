@@ -1,0 +1,21 @@
+{
+  "title": "Naked & famous",
+  "description": "Quatre ingrédients à parts égales, entre fumé, herbes et agrumes.",
+  "type": "cocktail",
+  "origin": "americaine",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "mezcal", "qty": 2.5, "unit": "cl" },
+    { "ingredient": "chartreuse jaune", "qty": 2.5, "unit": "cl" },
+    { "ingredient": "aperol", "qty": 2.5, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 2.5, "unit": "cl", "note": "jus" }
+  ],
+  "steps": [
+    "Verser tous les ingrédients dans un shaker rempli de glaçons et secouer.",
+    "Filtrer dans une coupe à cocktail."
+  ]
+}

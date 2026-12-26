@@ -1,32 +1,37 @@
 {
   "title": "Pâte feuilletée",
-  "description": "Six tours simples pour un feuilletage léger, fait au beurre.",
+  "description": "Un feuilletage express en quatre tours, avec le beurre mélangé directement à la pâte.",
   "type": "pate-de-base",
   "origin": "francaise",
   "themes": [],
-  "difficulty": 3,
-  "minutes": { "prep": 45, "rest": 150 },
-  "servings": { "count": 2, "unit": "fonds de 28 cm" },
+  "difficulty": 2,
+  "minutes": { "prep": 25, "rest": 40 },
+  "servings": { "count": 1, "unit": "pâton" },
   "photo": true,
   "photoCredit": { "author": "Roozitaa", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Making_puff_pastry_(butter_and_Water_dough_)_1.jpg" },
+  "source": "École Lenôtre, « Feuilletage en 3 minutes »",
   "ingredients": [
-    { "title": "Pour la détrempe" },
-    { "ingredient": "farine", "qty": 250, "unit": "g" },
+    { "ingredient": "farine", "qty": 200, "unit": "g", "note": "type 45, tamisée" },
+    { "ingredient": "beurre", "qty": 250, "unit": "g", "note": "froid, en morceaux" },
     { "ingredient": "eau", "qty": 12.5, "unit": "cl", "note": "froide" },
-    { "ingredient": "beurre", "qty": 30, "unit": "g", "note": "fondu" },
-    { "ingredient": "sel", "qty": 5, "unit": "g" },
-    { "title": "Pour le tourage" },
-    { "ingredient": "beurre", "qty": 160, "unit": "g", "note": "froid, de préférence sec" }
+    { "ingredient": "sel", "qty": 5, "unit": "g", "note": "fin" },
+    { "ingredient": "vinaigre blanc", "qty": 1, "unit": "c. à c." }
   ],
   "steps": [
-    "Mélanger la farine, le sel, l'eau et le beurre fondu. Former un carré, filmer et laisser au frais 30 min.",
-    "Aplatir le beurre de tourage en carré entre deux feuilles de papier cuisson.",
-    "Étaler la détrempe, poser le beurre au centre et refermer les bords par-dessus.",
-    "Étaler en long rectangle et plier en trois : premier tour simple. Tourner la pâte d'un quart de tour et recommencer.",
-    "Laisser reposer 30 min au frais, puis refaire deux tours. Répéter jusqu'à six tours au total.",
-    "Laisser reposer 1 h au frais avant d'étaler."
+    "Mélanger l'eau froide, le sel et le vinaigre dans un petit récipient.",
+    "Tamiser la farine dans un saladier, faire un puits et y verser le mélange.",
+    "Rabattre la farine vers le centre du bout des doigts, puis malaxer sans trop travailler la pâte. Faire une croix dessus.",
+    "Ajouter le beurre, mélanger rapidement, juste pour le répartir, et former une boule.",
+    "Fariner légèrement le plan de travail et chaque face de la boule.",
+    "Abaisser en pressant toute la surface au rouleau. Tourner d'un quart de tour et presser de nouveau, perpendiculairement aux marques.",
+    "Retourner la pâte, recommencer, puis lui donner une forme carrée.",
+    "Premier tour : étendre la pâte sur 60 cm de long et 20 cm de large, la plier en trois et passer un léger coup de rouleau parallèle aux plis.",
+    "Deuxième tour : pivoter d'un quart de tour, placer le rouleau perpendiculairement aux plis, étendre et plier de même. Laisser reposer 20 min.",
+    "Troisième et quatrième tours : recommencer deux fois, en pivotant d'un quart de tour à chaque fois.",
+    "Étaler la pâte, puis la laisser 20 à 60 min au réfrigérateur avant de la cuire à 180 °C."
   ],
   "tips": [
-    "Si le beurre ramollit ou perce, remettre la pâte au frais avant de continuer."
+    "Marquer la pâte du bout des doigts pour se souvenir du nombre de tours : quatre pressions à la fin.",
+    "À préparer de préférence 24 h à l'avance. Elle se garde 2 à 3 jours au réfrigérateur."
   ]
 }

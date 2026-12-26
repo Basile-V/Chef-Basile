@@ -1,29 +1,36 @@
 {
   "title": "Pâte sablée",
-  "description": "Friable et beurrée, pour les tartes aux fruits et les petits sablés.",
+  "description": "Friable et fine grâce au sucre glace, parfumée aux grains de vanille.",
   "type": "pate-de-base",
   "origin": "francaise",
   "themes": [],
   "difficulty": 1,
-  "minutes": { "prep": 15, "rest": 60 },
-  "servings": { "count": 1, "unit": "fond de 28 cm" },
+  "minutes": { "prep": 20, "rest": 30 },
+  "servings": { "count": 2, "unit": "fonds de 28,5 cm" },
   "photo": true,
   "photoCredit": { "author": "rmkoske", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Strawberry,_kiwi_and_blueberry_tart_by_rmkoske.jpg" },
+  "source": "Traité de Miamologie",
   "ingredients": [
-    { "ingredient": "farine", "qty": 250, "unit": "g" },
-    { "ingredient": "beurre", "qty": 125, "unit": "g", "note": "froid, en dés" },
-    { "ingredient": "sucre", "qty": 100, "unit": "g" },
-    { "ingredient": "œuf", "qty": 1 },
-    { "ingredient": "sel", "qty": 1, "unit": "pincée" }
+    { "ingredient": "farine", "qty": 480, "unit": "g", "note": "T55 ou T45" },
+    { "ingredient": "beurre", "qty": 270, "unit": "g", "note": "un peu ramolli" },
+    { "ingredient": "sucre glace", "qty": 184, "unit": "g" },
+    { "ingredient": "œuf", "qty": 1, "note": "entier" },
+    { "ingredient": "œuf", "qty": 1, "note": "jaune seulement" },
+    { "ingredient": "eau", "qty": 2, "unit": "c. à s.", "note": "plus ou moins selon la farine" },
+    { "ingredient": "vanille", "qty": 1, "unit": "gousse", "note": "les grains" },
+    { "ingredient": "sel", "qty": 3, "unit": "g", "note": "fin" }
   ],
   "steps": [
-    "Mélanger la farine, le sucre et le sel.",
-    "Ajouter le beurre et sabler du bout des doigts.",
-    "Incorporer l'œuf battu et rassembler en boule, sans pétrir.",
-    "Filmer et laisser reposer au frais.",
-    "Étaler entre deux feuilles de papier cuisson."
+    "Mélanger du bout des doigts le beurre, le sucre glace, la farine, la vanille et le sel, jusqu'à obtenir un sable. Ne pas dépasser 3 min : le beurre ne doit pas fondre.",
+    "Ajouter les œufs et l'eau, mélanger à la main et s'arrêter dès que la pâte se forme.",
+    "Fariner légèrement la pâte, la diviser en deux, aplatir chaque part en disque et la filmer.",
+    "Laisser reposer 25 à 40 min au réfrigérateur, pas plus : elle deviendrait très dure.",
+    "Étaler sans forcer, quand la pâte est entre 15 et 20 °C.",
+    "Cuire à 180 °C, chaleur tournante. Surveiller : elle colore plus vite qu'une pâte brisée."
   ],
   "tips": [
-    "La pâte casse facilement : les morceaux se ressoudent au doigt dans le moule."
+    "Pour un seul moule de 26,5 cm : 220 g de farine, 125 g de beurre, 85 g de sucre glace et 1 c. à s. d'eau.",
+    "Pour un seul moule de 20 cm : 170 g de farine, 95 g de beurre, 65 g de sucre glace, 1 œuf et 1 c. à s. d'eau.",
+    "Pour une pâte plus craquante, remplacer le sucre glace par du sucre en poudre ou même cristal."
   ]
 }

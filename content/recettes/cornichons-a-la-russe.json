@@ -1,0 +1,32 @@
+{
+  "title": "Cornichons à la russe",
+  "description": "Fermentés au sel, à l'aneth et à l'ail, sans une goutte de vinaigre.",
+  "type": "accompagnement",
+  "themes": ["legumes"],
+  "seasons": ["ete"],
+  "difficulty": 1,
+  "minutes": { "prep": 25, "cook": 10, "rest": 20160 },
+  "servings": { "count": 1, "unit": "bocal de 1 litre" },
+  "ingredients": [
+    { "ingredient": "cornichon", "qty": 700, "unit": "g", "note": "gros, de 7 à 10 cm" },
+    { "ingredient": "eau", "qty": 50, "unit": "cl" },
+    { "ingredient": "sel", "qty": 10, "unit": "g", "note": "gros, gris de mer" },
+    { "ingredient": "sucre", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "ail", "qty": 1, "unit": "gousse" },
+    { "ingredient": "graine de coriandre", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "aneth", "qty": 1, "unit": "brin", "note": "une tige, ou de fenouil" },
+    { "ingredient": "aneth", "note": "quelques brins frais" },
+    { "ingredient": "piment", "qty": 1, "note": "petit et piquant, frais ou sec" }
+  ],
+  "steps": [
+    "Faire bouillir l'eau avec le sel et le sucre, puis laisser tiédir.",
+    "Rincer les cornichons pour enlever le duvet et les sécher dans un torchon.",
+    "Placer une partie des aromates au fond du bocal, ranger les cornichons debout en les serrant bien, puis ajouter le reste des aromates.",
+    "Porter de nouveau l'eau à ébullition et la verser bouillante, jusqu'à recouvrir les cornichons. Fermer hermétiquement.",
+    "Poser le bocal sur une assiette, en cas de débordement, et laisser fermenter au moins 2 semaines à température ambiante."
+  ],
+  "tips": [
+    "On peut ajouter au fond du bocal une feuille de vigne, de chêne ou de cassis.",
+    "Ils se gardent plusieurs années à température ambiante. Une fois ouvert, le bocal se garde environ 6 mois au frais."
+  ]
+}

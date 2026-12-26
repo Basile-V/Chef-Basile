@@ -1,0 +1,18 @@
+{
+  "title": "Dry martini",
+  "description": "Sec et limpide : tout tient à la qualité du gin et à la fraîcheur du verre.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "gin", "qty": 6, "unit": "cl" },
+    { "ingredient": "vermouth dry", "qty": 1, "unit": "cl" }
+  ],
+  "steps": [
+    "Mélanger le gin et le vermouth avec des glaçons, dans un verre à mélange.",
+    "Filtrer dans un verre à martini glacé, sans glace."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Pâte de curry vert",
+  "description": "Kàeng khĭao wăan : la plus vive des pâtes thaïes, végétale et citronnée.",
+  "type": "sauce",
+  "origin": "asiatique",
+  "themes": ["epice"],
+  "difficulty": 2,
+  "minutes": { "prep": 35, "cook": 5 },
+  "servings": { "count": 1, "unit": "recette de pâte" },
+  "source": "François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "piment vert", "qty": 15, "note": "petits (prik ki noo)" },
+    { "ingredient": "piment vert", "qty": 3, "note": "longs (prik chi fa), jusqu'à 5" },
+    { "ingredient": "graine de coriandre", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "graine de cumin", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "grain de poivre blanc", "qty": 20 },
+    { "ingredient": "sel", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "citronnelle", "qty": 2, "note": "tiges, partie blanche" },
+    { "ingredient": "galanga", "qty": 2, "unit": "c. à c." },
+    { "ingredient": "combava", "qty": 2, "unit": "c. à c.", "note": "zeste" },
+    { "ingredient": "coriandre", "qty": 4, "unit": "c. à c.", "note": "racine, ou base des tiges" },
+    { "ingredient": "échalote", "qty": 4 },
+    { "ingredient": "ail", "qty": 10, "unit": "gousse", "note": "ou 12" },
+    { "ingredient": "pâte de crevettes", "qty": 2, "unit": "c. à c." }
+  ],
+  "steps": [
+    "Torréfier à sec les graines de coriandre et de cumin dans une poêle, à feu doux.",
+    "Les piler au mortier avec le poivre et le sel.",
+    "Ajouter les autres ingrédients en les pilant un à un, du plus ferme au plus tendre : citronnelle finement ciselée, galanga haché, zeste de combava, racine de coriandre hachée, piments hachés, échalotes hachées, ail haché, puis pâte de crevettes chauffée quelques instants à la poêle pour adoucir son odeur.",
+    "Écraser jusqu'à obtenir une pâte lisse."
+  ]
+}

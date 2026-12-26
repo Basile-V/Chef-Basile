@@ -1,0 +1,21 @@
+{
+  "title": "Negroni sbagliato",
+  "description": "Le negroni « raté » de Milan, où le prosecco remplace le gin.",
+  "type": "cocktail",
+  "origin": "italienne",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "campari", "qty": 3, "unit": "cl" },
+    { "ingredient": "vermouth rouge", "qty": 3, "unit": "cl" },
+    { "ingredient": "prosecco", "qty": 6, "unit": "cl" }
+  ],
+  "steps": [
+    "Remplir de glace un verre old fashioned.",
+    "Verser le campari et le vermouth, puis mélanger.",
+    "Compléter de prosecco."
+  ]
+}

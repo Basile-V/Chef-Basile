@@ -1,0 +1,21 @@
+{
+  "title": "Cosmopolitan",
+  "description": "L'icône des années 2000, rose, acidulée et servie glacée.",
+  "type": "cocktail",
+  "origin": "americaine",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "vodka", "qty": 4, "unit": "cl", "note": "parfumée au citron" },
+    { "ingredient": "triple sec", "qty": 2, "unit": "cl" },
+    { "ingredient": "jus de canneberge", "qty": 2, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 2, "unit": "cl", "note": "jus" }
+  ],
+  "steps": [
+    "Verser tous les ingrédients dans un shaker rempli de glaçons et secouer.",
+    "Filtrer dans un verre à martini glacé, sans glace."
+  ]
+}

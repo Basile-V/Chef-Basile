@@ -1,0 +1,22 @@
+{
+  "title": "Moscow mule",
+  "description": "Vodka, gingembre et citron vert, bien frais dans un mug en cuivre.",
+  "type": "cocktail",
+  "origin": "americaine",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "vodka", "qty": 5, "unit": "cl" },
+    { "ingredient": "ginger beer", "qty": 15, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 2, "unit": "cl", "note": "jus" },
+    { "ingredient": "gingembre confit", "qty": 1, "note": "un morceau, au bout d'un pic" }
+  ],
+  "steps": [
+    "Remplir de glace un mug en cuivre.",
+    "Verser la vodka et le jus de citron vert, puis compléter de ginger beer.",
+    "Ajouter le gingembre confit au bout d'un pic, pour remuer le cocktail."
+  ]
+}

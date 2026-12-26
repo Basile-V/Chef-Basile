@@ -1,0 +1,22 @@
+{
+  "title": "Porn star martini",
+  "description": "Vanille et fruit de la Passion, avec un shot de champagne à côté.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "vodka", "qty": 4, "unit": "cl", "note": "parfumée à la vanille" },
+    { "ingredient": "liqueur de fruit de la Passion", "qty": 2, "unit": "cl" },
+    { "ingredient": "purée de fruit de la Passion", "qty": 2, "unit": "cl" },
+    { "ingredient": "citron vert", "qty": 2, "unit": "cl", "note": "jus" },
+    { "ingredient": "champagne", "note": "1 shot par verre, servi à part" }
+  ],
+  "steps": [
+    "Verser tous les ingrédients, sauf le champagne, dans un shaker rempli de glaçons et secouer.",
+    "Filtrer dans un verre à martini, sans glace.",
+    "Servir le champagne à part, dans un verre à shot."
+  ]
+}

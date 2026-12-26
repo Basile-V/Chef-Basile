@@ -1,0 +1,23 @@
+{
+  "title": "Manhattan",
+  "description": "Un classique new-yorkais, rond et épicé, au whiskey de seigle.",
+  "type": "cocktail",
+  "origin": "americaine",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "whiskey", "qty": 5, "unit": "cl", "note": "de seigle (rye)" },
+    { "ingredient": "vermouth rouge", "qty": 2, "unit": "cl" },
+    { "ingredient": "angostura", "qty": 2, "unit": "trait", "note": "bitter" },
+    { "ingredient": "orange", "note": "1 zeste par verre" },
+    { "ingredient": "cerise amarena", "qty": 1, "note": "avec le zeste ou à sa place", "optional": true }
+  ],
+  "steps": [
+    "Mélanger le whiskey, le vermouth et l'angostura avec des glaçons, dans un verre à mélange.",
+    "Filtrer dans une coupe glacée, sans glace.",
+    "Décorer du zeste d'orange, de la cerise, ou des deux."
+  ]
+}

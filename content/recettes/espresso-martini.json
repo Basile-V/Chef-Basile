@@ -1,0 +1,19 @@
+{
+  "title": "Espresso martini",
+  "description": "Corsé et mousseux, pour réveiller une fin de repas.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "vodka", "qty": 5, "unit": "cl" },
+    { "ingredient": "liqueur de café", "qty": 2, "unit": "cl" },
+    { "ingredient": "café", "qty": 3, "unit": "cl", "note": "espresso fraîchement préparé" }
+  ],
+  "steps": [
+    "Verser tous les ingrédients dans un shaker rempli de glaçons et secouer énergiquement.",
+    "Filtrer dans un verre à martini, sans glace."
+  ]
+}

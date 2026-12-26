@@ -1,0 +1,24 @@
+{
+  "title": "Proxy cocktail",
+  "description": "Un cocktail sans spiritueux à composer soi-même, entre thé, fermentation et épices.",
+  "type": "cocktail",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "thé", "note": "ou infusion" },
+    { "ingredient": "kombucha", "note": "ou kéfir, ou autre boisson fermentée" },
+    { "ingredient": "verjus", "note": "ou jus acidulé" },
+    { "ingredient": "épice", "note": "ou plantes, ou agrumes" }
+  ],
+  "steps": [
+    "Choisir un thé ou une infusion, une boisson fermentée, une touche acide et un parfum.",
+    "Assembler en goûtant, puis servir dans un verre adapté."
+  ],
+  "tips": [
+    "C'est un principe plus qu'une recette : le livre ne donne aucune quantité.",
+    "Le kombucha et le kéfir peuvent contenir un peu d'alcool."
+  ]
+}

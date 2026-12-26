@@ -1,0 +1,36 @@
+{
+  "title": "Cookies chocochunk",
+  "description": "Croquants au bord, fondants au cœur, avec de gros éclats de chocolat noir.",
+  "type": "gouter",
+  "origin": "americaine",
+  "themes": ["chocolat"],
+  "difficulty": 1,
+  "minutes": { "prep": 25, "cook": 10, "rest": 480 },
+  "servings": { "count": 15, "unit": "cookies" },
+  "source": "Moko Hirayama, Mokonuts (Paris)",
+  "ingredients": [
+    { "ingredient": "farine", "qty": 240, "unit": "g", "note": "T55" },
+    { "ingredient": "chocolat noir", "qty": 200, "unit": "g", "note": "70 % de cacao minimum" },
+    { "ingredient": "beurre", "qty": 140, "unit": "g", "note": "doux" },
+    { "ingredient": "cassonade", "qty": 130, "unit": "g" },
+    { "ingredient": "sucre de canne", "qty": 100, "unit": "g", "note": "blond" },
+    { "ingredient": "levure chimique", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "bicarbonate de soude", "qty": 0.5, "unit": "c. à c.", "note": "alimentaire" },
+    { "ingredient": "sel", "qty": 1, "unit": "c. à c." },
+    { "ingredient": "œuf", "qty": 1, "note": "gros" },
+    { "ingredient": "fleur de sel" }
+  ],
+  "steps": [
+    "Mélanger la farine, la levure et le bicarbonate dans un saladier.",
+    "Faire fondre le beurre au bain-marie ou au micro-ondes. Hors du feu, incorporer les sucres et le sel.",
+    "Ajouter l'œuf et mélanger à la spatule.",
+    "Ajouter le mélange de poudres en deux fois, en mélangeant bien.",
+    "Couper le chocolat en grosses pépites et les incorporer.",
+    "Couvrir et laisser reposer au réfrigérateur toute la nuit, ou jusqu'à 24 h.",
+    "Le lendemain, préchauffer le four à 190 °C.",
+    "Diviser la pâte en portions, une par cookie, et les rouler en boules.",
+    "Les poser sur une plaque couverte de papier cuisson et parsemer d'un peu de fleur de sel.",
+    "Cuire environ 10 min : les bords doivent être dorés, les centres gonflés et la pâte sèche au toucher.",
+    "Laisser refroidir quelques minutes sur la plaque, puis transférer sur une grille."
+  ]
+}

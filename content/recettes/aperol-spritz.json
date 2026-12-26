@@ -1,0 +1,22 @@
+{
+  "title": "Aperol spritz",
+  "description": "La star des terrasses vénitiennes, légère, amère et pétillante.",
+  "type": "cocktail",
+  "origin": "italienne",
+  "themes": [],
+  "difficulty": 1,
+  "minutes": { "prep": 5 },
+  "servings": { "count": 1, "unit": "verre" },
+  "source": "Margot Lecarpentier et François-Régis Gaudry",
+  "ingredients": [
+    { "ingredient": "prosecco", "qty": 9, "unit": "cl" },
+    { "ingredient": "aperol", "qty": 6, "unit": "cl" },
+    { "ingredient": "eau gazeuse", "qty": 3, "unit": "cl" },
+    { "ingredient": "orange", "qty": 1, "unit": "tranche" }
+  ],
+  "steps": [
+    "Remplir de glaçons un grand verre à vin.",
+    "Verser le prosecco, l'aperol, puis l'eau gazeuse, et mélanger doucement.",
+    "Ajouter la tranche d'orange."
+  ]
+}

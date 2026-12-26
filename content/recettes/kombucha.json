@@ -1,0 +1,40 @@
+{
+  "title": "Kombucha",
+  "description": "Du thé sucré devenu pétillant et acidulé, à parfumer selon l'envie.",
+  "type": "boisson",
+  "origin": "asiatique",
+  "themes": [],
+  "difficulty": 2,
+  "minutes": { "prep": 30, "rest": 12960 },
+  "servings": { "count": 1, "unit": "bocal de 70 cl" },
+  "source": "Luna Kyung",
+  "ingredients": [
+    { "title": "Pour la cuvée" },
+    { "ingredient": "scoby", "qty": 1, "note": "ou mère de kombucha" },
+    { "ingredient": "thé", "qty": 60, "unit": "cl", "note": "vert ou noir, infusé très fort" },
+    { "ingredient": "sucre", "qty": 60, "unit": "g", "note": "blanc" },
+    { "ingredient": "kombucha", "qty": 10, "unit": "cl", "note": "non pasteurisé, ou de la cuvée précédente" },
+    { "title": "Pour parfumer" },
+    { "ingredient": "fruit", "note": "jus ou morceaux, ou végétaux séchés, décoction de plantes", "optional": true },
+    { "title": "Pour créer le scoby soi-même" },
+    { "ingredient": "kombucha", "qty": 10, "unit": "cl", "note": "non pasteurisé", "optional": true },
+    { "ingredient": "sucre", "qty": 5, "unit": "g", "note": "blanc, pour commencer", "optional": true },
+    { "ingredient": "sucre", "qty": 10, "unit": "g", "note": "blanc, pour le thé", "optional": true },
+    { "ingredient": "thé", "qty": 10, "unit": "cl", "note": "vert ou noir, infusé très fort et refroidi", "optional": true }
+  ],
+  "steps": [
+    "Pour créer le scoby : verser le kombucha dans un bol, y faire fondre la première part de sucre et couvrir d'un linge. Laisser 2 semaines à température ambiante, jusqu'à ce qu'un voile se forme et s'épaississe.",
+    "Dissoudre la seconde part de sucre dans le thé refroidi, soulever délicatement le scoby et verser le thé dessous. Couvrir et laisser encore 1 à 2 semaines : il est prêt quand le thé devient acide.",
+    "Pour la cuvée : faire fondre le sucre dans le thé, dans un bocal, et laisser revenir à température ambiante.",
+    "Ajouter le kombucha, puis y plonger le scoby.",
+    "Couvrir d'un linge et laisser fermenter 1 à 2 semaines à température ambiante, jusqu'à l'acidité voulue.",
+    "Réserver le scoby avec un peu de kombucha pour la cuvée suivante. Boire tel quel, ou poursuivre en bouteille.",
+    "Pour le rendre pétillant : transvaser dans une bouteille en verre épais à bouchon mécanique, avec les parfums choisis.",
+    "Laisser 2 à 3 jours à température ambiante, en ouvrant le bouchon de temps en temps pour laisser sortir du gaz, puis garder au frais."
+  ],
+  "tips": [
+    "Le gaz accumulé peut faire exploser la bouteille : verre épais obligatoire, et ne pas oublier de l'ouvrir les derniers jours.",
+    "Le temps indiqué suppose un scoby déjà prêt. Le créer demande 3 à 4 semaines de plus.",
+    "Pour faire une pause : garder le scoby plusieurs mois au frais, dans un bocal fermé, avec 20 à 30 cl de kombucha et autant de thé sucré."
+  ]
+}

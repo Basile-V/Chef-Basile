@@ -1,0 +1,44 @@
+{
+  "title": "La parmigiana qui veut devenir un ramen",
+  "description": "Des pâtes fraîches dans un bouillon d'aubergine grillée, entre Naples et Tokyo.",
+  "type": "plat",
+  "origin": "italienne",
+  "themes": ["pasta", "legumes"],
+  "seasons": ["ete"],
+  "difficulty": 2,
+  "minutes": { "prep": 45, "cook": 145 },
+  "servings": { "count": 4, "unit": "personnes" },
+  "source": "D'après Antonio Iacoviello (Gucci Osteria da Massimo Bottura, Tokyo)",
+  "ingredients": [
+    { "ingredient": "tagliatelle", "qty": 300, "unit": "g", "note": "tagliatelline ou tagliolini, fraîches, aux œufs" },
+    { "ingredient": "aubergine", "qty": 4 },
+    { "ingredient": "oignon nouveau", "qty": 1, "note": "gros" },
+    { "ingredient": "eau", "qty": 60, "unit": "cl" },
+    { "ingredient": "sauce soja", "qty": 4, "unit": "c. à s." },
+    { "ingredient": "concentré de tomates", "qty": 40, "unit": "g" },
+    { "ingredient": "ail", "qty": 1, "unit": "gousse" },
+    { "ingredient": "piment", "qty": 1, "note": "peperoncino entier, ou 2" },
+    { "ingredient": "parmesan", "note": "râpé" },
+    { "ingredient": "huile neutre", "note": "d'arachide" },
+    { "ingredient": "huile d'olive" },
+    { "ingredient": "sel" }
+  ],
+  "steps": [
+    "Préchauffer le four à 190 °C avec la lèchefrite à l'intérieur.",
+    "Couper deux aubergines en longueur, puis en cubes. Les poser sur la lèchefrite très chaude et les griller à sec 5 à 6 min au four.",
+    "Couper l'oignon en deux, émincer sa partie verte et griller chaque face des moitiés à sec sur la lèchefrite.",
+    "Dans une grande casserole, réunir l'eau, la moitié de la sauce soja, les cubes d'aubergine, les moitiés d'oignon et le vert.",
+    "Laisser frémir 2 h, puis filtrer pour obtenir le bouillon.",
+    "Tailler dans la troisième aubergine quatre disques de 2 cm d'épaisseur, puis les parer en pavés réguliers. Réserver.",
+    "Couper en dés les chutes et la dernière aubergine. Les frire 2 min dans l'huile d'arachide et les égoutter sur du papier absorbant.",
+    "Les mixer avec le concentré de tomates et un filet d'huile d'olive, pour obtenir une crème.",
+    "Dorer les pavés sur toutes leurs faces dans un peu d'huile d'olive, 7 à 8 min, puis déglacer avec le reste de la sauce soja.",
+    "Cuire les pâtes 1 à 2 min dans l'eau bouillante salée. Pendant ce temps, faire revenir l'ail émincé et le piment dans une poêle huilée.",
+    "Égoutter les pâtes et les mélanger à cet assaisonnement.",
+    "Dresser les pâtes dans des assiettes creuses. Saupoudrer les pavés de parmesan et les poser dessus.",
+    "Verser le bouillon autour, avec quelques cuillerées de crème d'aubergine."
+  ],
+  "tips": [
+    "Pour se rapprocher d'un ramen, placer les aubergines sous les pâtes."
+  ]
+}
