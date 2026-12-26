@@ -4,6 +4,7 @@ Mes recettes, pour moi et mes proches. On cherche par nom, catégorie ou ingréd
 
 - Portions ajustables, mode cuisine qui garde l'écran allumé.
 - Filtres par type, origine, thème, régime, temps, difficulté et saison.
+- Catégories repliables, et des onglets à part pour les cocktails et les pâtes de base.
 - Favoris et liste de courses, enregistrés sur l'appareil.
 - Installable sur l'écran d'accueil, et utilisable hors ligne après une première visite.
 
@@ -59,7 +60,7 @@ npm run dev
 npm run photo -- tarte-aux-pommes ~/Desktop/tarte.heic
 ```
 
-La commande réduit l'image et retire ses métadonnées, dont la position GPS. Ajouter ensuite `"photo": true` à la recette. Sans photo, la recette affiche une tuile de couleur.
+La commande réduit l'image et retire ses métadonnées, dont la position GPS. Ajouter ensuite `"photo": true` à la recette. Les photos sont facultatives : la présentation, celle d'un carnet, est faite pour s'en passer.
 
 Sans photo personnelle, `/ajouter-photo` dans Claude Code en cherche une sur Wikimedia Commons, sous licence libre. L'auteur est crédité sous la photo.
 

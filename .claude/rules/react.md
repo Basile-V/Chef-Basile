@@ -23,5 +23,5 @@ paths:
 
 - Mobile d'abord. Tout marche au doigt, sans survol. Cibles d'au moins 44 px.
 - HTML natif avant tout : `<button type="button">`, `<details>`, `<input type="checkbox">`, `<label>`. Une bascule expose `aria-pressed`.
-- Couleurs en variables CSS dans `style.css`, avec leur version sombre. Contraste AA. Focus visible.
+- Couleurs en variables CSS dans `style.css`. Thème clair seul, choisi par Basile. Contraste AA. Focus visible.
 - Ne pas compter sur la couleur seule. Polices système uniquement.

@@ -5,6 +5,17 @@ export type Diet = 'vegetarien' | 'vegan'
 export const DIETS: Record<Diet, string> = { vegetarien: 'Végétarien', vegan: 'Vegan' }
 export const MAX_MINUTES = [30, 60, 120]
 
+/** Les onglets, par adresse. Un type cité ici quitte l'onglet Recettes. */
+export const SECTIONS = {
+  '/': { label: 'Recettes', type: undefined },
+  '/cocktails': { label: 'Cocktails', type: 'cocktail' },
+  '/pates': { label: 'Pâtes de base', type: 'pate-de-base' },
+} as const
+export type Section = keyof typeof SECTIONS
+export const SECTION_PATHS = Object.keys(SECTIONS) as Section[]
+
+export const sectionOf = (type: string): Section => SECTION_PATHS.find((path) => SECTIONS[path].type === type) ?? '/'
+
 export type Filters = {
   text: string
   types: string[]

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { fixture as book } from './fixture.ts'
-import { dietOf, formatFilters, parseFilters, search, seasonOf, type Filters } from './search.ts'
+import { dietOf, formatFilters, parseFilters, search, seasonOf, type Filters, sectionOf } from './search.ts'
 
 const winter = new Date(2026, 11, 26)
 const none = parseFilters(book, new URLSearchParams())
@@ -72,4 +72,10 @@ test('les filtres survivent à un aller-retour par l’adresse, et l’inconnu e
   }
   assert.deepEqual(parseFilters(book, new URLSearchParams(formatFilters(filters))), filters)
   assert.deepEqual(parseFilters(book, new URLSearchParams('type=toString&regime=x&temps=7&niveau=9&avec=kryptonite')), none)
+})
+
+test('cocktails et pâtes de base ont leur onglet, le reste est dans Recettes', () => {
+  assert.equal(sectionOf('cocktail'), '/cocktails')
+  assert.equal(sectionOf('pate-de-base'), '/pates')
+  assert.equal(sectionOf('plat'), '/')
 })

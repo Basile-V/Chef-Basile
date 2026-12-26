@@ -45,6 +45,12 @@ export function useFavorites() {
   return { slugs, toggle }
 }
 
+/** Chapitres repliés du sommaire. */
+export function useClosedChapters() {
+  return useStored<string[]>('chapitres-fermes', (raw) =>
+    Array.isArray(raw) ? raw.filter((id) => typeof id === 'string') : [])
+}
+
 export type Shopping = { recipes: Record<string, number>; checked: string[] }
 
 export function useShopping() {

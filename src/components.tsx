@@ -1,8 +1,6 @@
-import { useState, type CSSProperties } from 'react'
+import { useState } from 'react'
 import { formatNumber } from './quantity.ts'
-import { book } from './recipes.ts'
 import { useShopping } from './storage.ts'
-import type { Recipe } from './types.ts'
 
 export function Header() {
   const [{ recipes }] = useShopping()
@@ -12,20 +10,6 @@ export function Header() {
       <a className="brand" href="/">Chef Basile</a>
       <a className="pill" href="/courses">Courses{count > 0 && ` (${count})`}</a>
     </header>
-  )
-}
-
-/** Photo de la recette, ou tuile colorée selon le type avec les initiales. */
-export function Thumb({ slug, recipe }: { slug: string; recipe: Recipe }) {
-  if (recipe.photo) return <img className="thumb" src={`/photos/${slug}-mini.jpg`} alt="" loading="lazy" />
-  const types = Object.keys(book.tags.types)
-  const hue = Math.round((types.indexOf(recipe.type) * 360) / types.length)
-  // « Pâte brisée » donne « Br » : sinon toutes les pâtes auraient la même tuile.
-  const initials = recipe.title.replace(/^Pâte (à )?/, '').slice(0, 2)
-  return (
-    <span className="thumb tile" style={{ '--hue': hue } as CSSProperties} aria-hidden="true">
-      {initials}
-    </span>
   )
 }
 

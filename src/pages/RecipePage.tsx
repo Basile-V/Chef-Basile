@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
-import { ShareButton, Stepper, Thumb } from '../components.tsx'
+import { ShareButton, Stepper } from '../components.tsx'
 import { expand, formatAmount, formatMinutes, formatNumber, ingredientName, scale, totalMinutes } from '../quantity.ts'
 import { book } from '../recipes.ts'
-import { DIETS, dietOf } from '../search.ts'
+import { DIETS, dietOf, sectionOf } from '../search.ts'
 import { useFavorites, useShopping } from '../storage.ts'
 import { DIFFICULTIES, type Line, type Recipe } from '../types.ts'
 
@@ -85,6 +85,7 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
   const favorite = favorites.slugs.includes(slug)
   const listed = shopping.recipes[slug]
   const { types, origins, themes } = book.tags
+  const list = sectionOf(recipe.type)
 
   function addToShopping() {
     // Un ingrédient déjà coché redevient à acheter si une nouvelle recette en demande.
@@ -98,7 +99,7 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
   return (
     <main className={cooking ? 'recipe cooking' : 'recipe'}>
       <div className="intro">
-        {recipe.photo && !cooking ? (
+        {recipe.photo && !cooking && (
           <img
             className="photo"
             src={`/photos/${slug}.jpg`}
@@ -109,8 +110,6 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
               if (!image.src.endsWith(mini)) image.src = mini
             }}
           />
-        ) : (
-          !cooking && <Thumb slug={slug} recipe={recipe} />
         )}
         {recipe.photoCredit && !cooking && (
           <p className="credit">
@@ -123,19 +122,19 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
         )}
         <div>
           <h1>{recipe.title}</h1>
-          {!cooking && <p>{recipe.description}</p>}
+          {!cooking && <p className="lead">{recipe.description}</p>}
         </div>
       </div>
 
       {!cooking && (
         <>
-          <div className="pills">
-            <a className="pill" href={`/?type=${recipe.type}`}>{types[recipe.type]}</a>
-            {recipe.origin && <a className="pill" href={`/?origine=${recipe.origin}`}>{origins[recipe.origin]}</a>}
+          <div className="tags">
+            <a href={list === '/' ? `/?type=${recipe.type}` : list}>{types[recipe.type]}</a>
+            {recipe.origin && <a href={`${list}?origine=${recipe.origin}`}>{origins[recipe.origin]}</a>}
             {recipe.themes.map((theme) => (
-              <a key={theme} className="pill" href={`/?theme=${theme}`}>{themes[theme]}</a>
+              <a key={theme} href={`${list}?theme=${theme}`}>{themes[theme]}</a>
             ))}
-            {diet && <a className="pill" href={`/?regime=${diet}`}>{DIETS[diet]}</a>}
+            {diet && <a href={`${list}?regime=${diet}`}>{DIETS[diet]}</a>}
           </div>
           <dl className="facts">
             <div><dt>Préparation</dt><dd>{formatMinutes(prep)}</dd></div>
@@ -180,7 +179,7 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
         </section>
         <section>
           <h2>Étapes</h2>
-          <ol className="steps">
+          <ol className="steps" role="list">
             {recipe.steps.map((step, index) => (
               <li key={step}>
                 {cooking ? (
@@ -197,7 +196,7 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
             ))}
           </ol>
           {recipe.tips && (
-            <aside>
+            <aside className="tips">
               <h2>Bon à savoir</h2>
               {recipe.tips.map((tip) => <p key={tip}>{tip}</p>)}
             </aside>

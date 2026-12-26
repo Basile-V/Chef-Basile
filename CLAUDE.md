@@ -19,7 +19,7 @@ npm run find-photo -- <mots>        # cherche des photos libres sur Wikimedia Co
 - `src/types.ts` : format du contenu. `src/content.test.ts` : son contrôle. Les deux changent ensemble.
 - `src/quantity.ts` et `src/search.ts` : toute la logique, en fonctions pures. Elles reçoivent le contenu en argument (`Book`), car Vite (`src/recipes.ts`) et Node (`scripts/load.ts`) ne le chargent pas pareil.
 - `src/fixture.ts` : petit livre stable pour les tests de logique. Ne pas tester la logique sur le vrai contenu.
-- `src/pages/` : une page par adresse, choisie dans `App.tsx`.
+- `src/pages/` : une page par adresse, choisie dans `App.tsx`. `Home.tsx` sert chaque onglet de `SECTIONS` (`src/search.ts`).
 - `src/storage.ts` : seul accès à `localStorage`.
 - `scripts/pages.ts` : après le build, écrit `dist/recettes/<slug>.html` avec titre et photo, pour l'aperçu dans les messageries. React affiche la page.
 - `scripts/photo.ts` : redimensionne une photo et retire ses métadonnées (position GPS). Toute photo passe par lui.
@@ -46,7 +46,7 @@ En fin de tour, le hook `.claude/hooks/check.sh` relance `npm run check` si le d
 
 ## Vérifier un changement d'interface
 
-Regarder le résultat : captures avec Chrome (`--headless=new --screenshot`) en 390 et 1280 px, clair et sombre, sans erreur en console. Outils de navigateur dans un dossier temporaire, jamais dans le projet.
+Regarder le résultat : captures avec Chrome (`--headless=new --screenshot`) en 390 et 1280 px, sans erreur en console. Outils de navigateur dans un dossier temporaire, jamais dans le projet.
 
 ## Git
 

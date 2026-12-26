@@ -32,7 +32,7 @@ npm run find-photo -- "chocolate mousse"
 - les visages, marques, logos, textes et montages ;
 - les photos floues, sombres, ou dont le plat est coupé une fois recadré en 16/9 et en carré.
 
-Pour une pâte de base, montrer la pâte elle-même ou une réalisation simple. Si rien ne convient, laisser la tuile de couleur et le dire : mieux vaut pas de photo qu'une photo trompeuse.
+Pour une pâte de base, montrer la pâte elle-même ou une réalisation simple. Si rien ne convient, laisser la recette sans photo et le dire : mieux vaut pas de photo qu'une photo trompeuse.
 
 ## 3. Installer
 
