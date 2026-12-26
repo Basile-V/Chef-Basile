@@ -61,6 +61,8 @@ npm run photo -- tarte-aux-pommes ~/Desktop/tarte.heic
 
 La commande réduit l'image et retire ses métadonnées, dont la position GPS. Ajouter ensuite `"photo": true` à la recette. Sans photo, la recette affiche une tuile de couleur.
 
+Sans photo personnelle, `/ajouter-photo` dans Claude Code en cherche une sur Wikimedia Commons, sous licence libre. L'auteur est crédité sous la photo.
+
 ## Mettre en ligne
 
 Le site est hébergé par Cloudflare Workers, en fichiers statiques seuls. Une fois le dépôt relié, chaque push sur `main` le met à jour.

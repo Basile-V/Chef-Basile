@@ -5,6 +5,7 @@
       "Bash(npm run check)",
       "Bash(npm run build)",
       "Bash(npm run photo *)",
+      "Bash(npm run find-photo *)",
       "Bash(git push origin main)"
     ]
   },

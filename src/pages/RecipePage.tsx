@@ -112,6 +112,15 @@ export function RecipePage({ slug, recipe }: { slug: string; recipe: Recipe }) {
         ) : (
           !cooking && <Thumb slug={slug} recipe={recipe} />
         )}
+        {recipe.photoCredit && !cooking && (
+          <p className="credit">
+            Photo :{' '}
+            <a href={recipe.photoCredit.url} target="_blank" rel="noreferrer">
+              {recipe.photoCredit.author}, {recipe.photoCredit.license}
+            </a>
+            , recadrée
+          </p>
+        )}
         <div>
           <h1>{recipe.title}</h1>
           {!cooking && <p>{recipe.description}</p>}

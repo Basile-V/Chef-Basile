@@ -26,6 +26,8 @@ export type Recipe = {
   minutes: { prep: number; cook?: number; rest?: number }
   servings: { count: number; unit: string }
   photo?: true
+  /** Auteur d'une photo trouvée sur internet. Absent : photo personnelle. */
+  photoCredit?: { author: string; license: string; url: string }
   source?: string
   ingredients: Line[]
   steps: string[]

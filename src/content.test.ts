@@ -77,12 +77,21 @@ test('chaque recette respecte le format', () => {
           origin: oneOf(Object.keys(origins)),
           seasons: listOf(SEASONS),
           photo: flag,
+          photoCredit: [(value) => typeof value === 'object', 'un objet'],
           source: text,
           tips: [isTexts, 'une liste de textes'],
         },
       ),
       ...check(`${file} minutes`, recipe.minutes, { prep: positive }, { cook: positive, rest: positive }),
       ...check(`${file} servings`, recipe.servings, { count: positive, unit: text }),
+      ...(recipe.photoCredit
+        ? check(`${file} photoCredit`, recipe.photoCredit, {
+            author: text,
+            license: [(value) => typeof value === 'string' && /^(CC0|Public domain|CC BY(-SA)? \d\.\d)$/.test(value), 'une licence libre'],
+            url: [(value) => typeof value === 'string' && value.startsWith('https://'), 'une adresse https'],
+          })
+        : []),
+      ...(recipe.photoCredit && !recipe.photo ? [`${file} : « photoCredit » sans « photo »`] : []),
       ...(Array.isArray(lines) ? lines.flatMap((line, i) => checkLine(`${file} ingrédient ${i + 1}`, line)) : []),
     ]
   })

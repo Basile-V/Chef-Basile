@@ -10,6 +10,7 @@ npm run check    # oxlint, types, puis tests (contenu compris)
 npm run build    # check, build dans dist/, puis une page HTML par recette
 npm run preview  # sert dist/, http://localhost:4173
 npm run photo -- <recette> <image>  # prépare la photo d'un plat
+npm run find-photo -- <mots>        # cherche des photos libres sur Wikimedia Commons
 ```
 
 ## Carte
@@ -24,11 +25,11 @@ npm run photo -- <recette> <image>  # prépare la photo d'un plat
 - `scripts/photo.ts` : redimensionne une photo et retire ses métadonnées (position GPS). Toute photo passe par lui.
 - `vite.config.ts` : mode hors ligne. `.env` : adresse publique du site, seule valeur à changer si elle bouge.
 
-Les règles détaillées se chargent selon le dossier touché : `.claude/rules/recettes.md` pour le contenu, `.claude/rules/react.md` pour le code. Pour ajouter une recette, suivre le skill `ajouter-recette`.
+Les règles détaillées se chargent selon le dossier touché : `.claude/rules/recettes.md` pour le contenu, `.claude/rules/react.md` pour le code. Pour ajouter une recette, suivre le skill `ajouter-recette`. Pour illustrer un plat, le skill `ajouter-photo`.
 
 ## Principes
 
-- **Tout est statique.** Pas de serveur, de base de données, de compte ni de requête vers un autre site (police, CDN, statistiques).
+- **Tout est statique.** Pas de serveur, de base de données, de compte ni de requête vers un autre site (police, CDN, statistiques). Seuls les scripts de développement utilisent le réseau.
 - **Dépendances à l'exécution : `react` et `react-dom`.** Pas de routeur, de store ni de lib CSS ou UI. De vrais liens, et l'état des filtres dans l'adresse.
 - **Ce qui se déduit ne se saisit pas** : régime, temps total et ingrédients d'une recette liée sont calculés.
 - **Une règle vit à un seul endroit.** Si un type ou un test peut la vérifier, l'y mettre plutôt que l'écrire ici.
